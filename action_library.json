@@ -1,0 +1,880 @@
+{
+  "Comment.Comment": {
+    "package": {
+      "name": "Comment",
+      "version": "2.17.0",
+      "settingsAttributes": []
+    },
+    "jar": "bot-command-comment-2.17.0.jar",
+    "sample_node": {
+      "uid": "bbbaba7d-278a-416f-969b-dda5d64914b7",
+      "commandName": "Comment",
+      "packageName": "Comment",
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "comment",
+          "value": {
+            "type": "STRING",
+            "string": "===================================================================="
+          }
+        }
+      ]
+    }
+  },
+  "ErrorHandler.try": {
+    "package": {
+      "name": "ErrorHandler",
+      "version": "2.13.0-20241115-120032",
+      "settingsAttributes": []
+    },
+    "jar": "bot-command-error-handler-2.13.0-20241115-120032.jar",
+    "sample_node": {
+      "uid": "5ead874c-5d36-4f8c-921a-63d18b4f5d12",
+      "commandName": "try",
+      "packageName": "ErrorHandler",
+      "disabled": false
+    }
+  },
+  "ErrorHandler.catch": {
+    "package": {
+      "name": "ErrorHandler",
+      "version": "2.13.0-20241115-120032",
+      "settingsAttributes": []
+    },
+    "jar": "bot-command-error-handler-2.13.0-20241115-120032.jar",
+    "sample_node": {
+      "uid": "ef59b4a5-deeb-4dca-ac52-f62555cb0f2f",
+      "commandName": "catch",
+      "packageName": "ErrorHandler",
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "exceptionType",
+          "value": {
+            "type": "EXCEPTION",
+            "exceptionName": "BotException",
+            "packageName": "ErrorHandler"
+          }
+        }
+      ],
+      "returns": {
+        "errorMessage": {
+          "type": "VARIABLE",
+          "variableName": "sErrorMessage"
+        },
+        "errorLineNumber": {
+          "type": "VARIABLE",
+          "variableName": "nErrorLineNumber"
+        }
+      }
+    }
+  },
+  "Logger.log": {
+    "package": {
+      "name": "Logger",
+      "version": "1.1.0-20230124-104548",
+      "settingsAttributes": []
+    },
+    "jar": "Logger-1.1.0-20230124-104548.jar",
+    "sample_node": {
+      "uid": "3b4e6a4b-4d1a-404d-85f4-0a720eab4d2f",
+      "commandName": "log",
+      "packageName": "Logger",
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "logType",
+          "value": {
+            "type": "STRING",
+            "string": "INFO"
+          }
+        },
+        {
+          "name": "logMessage",
+          "value": {
+            "type": "STRING",
+            "string": "Generating report from table for GTK processing"
+          }
+        },
+        {
+          "name": "reference",
+          "value": {
+            "type": "STRING",
+            "string": ""
+          }
+        }
+      ]
+    }
+  },
+  "String.assign": {
+    "package": {
+      "name": "String",
+      "version": "5.11.3",
+      "settingsAttributes": []
+    },
+    "jar": "bot-command-string-5.11.3.jar",
+    "sample_node": {
+      "uid": "f38099c5-c4f1-44c4-a541-71ffd7674c91",
+      "commandName": "assign",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "sourceString",
+          "value": {
+            "type": "STRING",
+            "expression": "$SystemVariablesPackage:CurrentMonth$_$SystemVariablesPackage:CurrentDay$_$SystemVariablesPackage:CurrentYear$"
+          }
+        }
+      ],
+      "returnTo": {
+        "type": "VARIABLE",
+        "variableName": "sCurrentDate"
+      }
+    }
+  },
+  "Dictionary.get": {
+    "package": {
+      "name": "Dictionary",
+      "version": "3.14.0",
+      "settingsAttributes": []
+    },
+    "jar": "bot-command-dictionary-3.14.0.jar",
+    "sample_node": {
+      "uid": "87b711eb-6fee-4e50-8851-8e13f0f6948f",
+      "commandName": "get",
+      "packageName": "Dictionary",
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "sourceMap",
+          "value": {
+            "type": "VARIABLE",
+            "variableName": "pDictConfig"
+          }
+        },
+        {
+          "name": "key",
+          "value": {
+            "type": "STRING",
+            "string": "WW_Finance_GTKRebateValidation_DBConnection"
+          }
+        }
+      ],
+      "returnTo": {
+        "type": "VARIABLE",
+        "variableName": "sDbConnectionString"
+      }
+    }
+  },
+  "Step.step": {
+    "package": {
+      "name": "Step",
+      "version": "2.6.0",
+      "settingsAttributes": []
+    },
+    "jar": "bot-command-step-2.6.0.jar",
+    "sample_node": {
+      "uid": "86cd6564-d265-4fea-acbb-f1b151fdcb6c",
+      "commandName": "step",
+      "packageName": "Step",
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "title",
+          "value": {
+            "type": "STRING",
+            "string": "Connecting to DB and executing select statement for report"
+          }
+        }
+      ]
+    }
+  },
+  "If.if": {
+    "package": {
+      "name": "If",
+      "version": "3.7.14-20231116-000453",
+      "settingsAttributes": []
+    },
+    "jar": "bot-command-if-3.7.14-20231116-000453.jar",
+    "sample_node": {
+      "uid": "599687ec-e55b-4db1-9420-491f7b5f3b89",
+      "commandName": "if",
+      "packageName": "If",
+      "disabled": false,
+      "attributes": [
+        {
+          "attributes": [
+            {
+              "name": "sourceFilePath",
+              "value": {
+                "type": "FILE",
+                "expression": "file://$sBaseFolderPath$/Reports/GTKDataProcessingReport_$sCurrentDate$.xlsx"
+              }
+            },
+            {
+              "name": "waitTimeout",
+              "value": {
+                "type": "NUMBER",
+                "number": "0"
+              }
+            }
+          ],
+          "name": "condition",
+          "value": {
+            "type": "CONDITIONAL",
+            "conditionalName": "fileExists",
+            "packageName": "File"
+          }
+        }
+      ]
+    }
+  },
+  "Excel_MS.CloseSpreadsheet": {
+    "package": {
+      "name": "Excel_MS",
+      "version": "6.21.7",
+      "settingsAttributes": []
+    },
+    "jar": "bot-command-msexcel-6.21.7.jar",
+    "sample_node": {
+      "uid": "ccd3c54f-3ca6-4039-a6fe-6a9ec923dd83",
+      "commandName": "CloseSpreadsheet",
+      "packageName": "Excel_MS",
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "isSave",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": true
+          }
+        },
+        {
+          "name": "session",
+          "value": {
+            "type": "SESSION",
+            "expression": "$sExcelSession$"
+          }
+        }
+      ]
+    }
+  },
+  "Dictionary.put": {
+    "package": {
+      "name": "Dictionary",
+      "version": "3.14.0",
+      "settingsAttributes": []
+    },
+    "jar": "bot-command-dictionary-3.14.0.jar",
+    "sample_node": {
+      "uid": "1cd16489-f9f1-4e80-b42c-8c371416967d",
+      "commandName": "put",
+      "packageName": "Dictionary",
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "sourceMap",
+          "value": {
+            "type": "VARIABLE",
+            "variableName": "dHpcmMappingConfig"
+          }
+        },
+        {
+          "name": "key",
+          "value": {
+            "type": "STRING",
+            "string": "ContainerName"
+          }
+        },
+        {
+          "name": "varOrManual",
+          "value": {
+            "type": "STRING",
+            "string": "Manual"
+          }
+        },
+        {
+          "name": "subtype",
+          "value": {
+            "type": "STRING",
+            "string": "String"
+          }
+        },
+        {
+          "name": "stringVal",
+          "value": {
+            "type": "STRING",
+            "expression": "$iHpcmContainerNumber$"
+          }
+        }
+      ]
+    }
+  },
+  "TaskBot.runTask": {
+    "package": {
+      "name": "TaskBot",
+      "version": "2.8.0-20230530-152744",
+      "settingsAttributes": []
+    },
+    "jar": "bot-command-task-2.8.0-20230530-152744.jar",
+    "sample_node": {
+      "uid": "85532b86-7750-4f5e-8e6b-7e56d319fc2a",
+      "commandName": "runTask",
+      "packageName": "TaskBot",
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "taskbot",
+          "value": {
+            "type": "TASKBOT",
+            "taskbotInput": {
+              "type": "DICTIONARY",
+              "dictionary": [
+                {
+                  "key": "iBaseFolderPath",
+                  "value": {
+                    "type": "STRING",
+                    "expression": "$iBaseFolderPath$"
+                  }
+                },
+                {
+                  "key": "dHpRmMappingConfig",
+                  "value": {
+                    "type": "DICTIONARY",
+                    "expression": "$dHpcmMappingConfig$"
+                  }
+                },
+                {
+                  "key": "sSpSession",
+                  "value": {
+                    "type": "SESSION",
+                    "expression": "$sSpSession$"
+                  }
+                }
+              ]
+            },
+            "taskbotFile": {
+              "type": "FILE",
+              "string": "repository:///Automation%20Anywhere/Bots/Legal/Records%20Management/Records%20Management/PolyRecordsIngestion_Performer_WW_44/Tasks/SubTasks/CreateFolderStructure"
+            }
+          }
+        },
+        {
+          "name": "repeatOption",
+          "value": {
+            "type": "STRING",
+            "string": "DO_NOT_REPEAT"
+          }
+        },
+        {
+          "name": "delayNextRepetition",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": false
+          }
+        },
+        {
+          "name": "continueOnError",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": false
+          }
+        }
+      ],
+      "returnTo": {
+        "type": "DICTIONARY",
+        "dictionary": [
+          {
+            "key": "sContainerName",
+            "value": {
+              "type": "VARIABLE",
+              "variableName": "oContainerName"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "String.replace": {
+    "package": {
+      "name": "String",
+      "version": "5.10.0",
+      "settingsAttributes": []
+    },
+    "jar": "bot-command-string-5.10.0.jar",
+    "sample_node": {
+      "uid": "9a7b3f6c-b433-466b-9104-a1ff4c393d89",
+      "commandName": "replace",
+      "packageName": "String",
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "sourceString",
+          "value": {
+            "type": "STRING",
+            "expression": "$sDbConnectionString$"
+          }
+        },
+        {
+          "name": "find",
+          "value": {
+            "type": "STRING",
+            "string": "{{ServerName}},{{Port}}"
+          }
+        },
+        {
+          "name": "isCaseSensitive",
+          "value": {
+            "type": "STRING",
+            "string": "true"
+          }
+        },
+        {
+          "name": "isRegularExpression",
+          "value": {
+            "type": "STRING",
+            "string": "false"
+          }
+        },
+        {
+          "name": "startIndex",
+          "value": {
+            "type": "NUMBER",
+            "number": "1"
+          }
+        },
+        {
+          "name": "count",
+          "value": {
+            "type": "NUMBER",
+            "number": "-1"
+          }
+        },
+        {
+          "name": "replaceWith",
+          "value": {
+            "type": "STRING",
+            "expression": "$@gGDBA_DB_Server$,$@gGDBA_DB_Port.Number:toString$"
+          }
+        }
+      ],
+      "returnTo": {
+        "type": "VARIABLE",
+        "variableName": "sDbConnectionString"
+      }
+    }
+  },
+  "Loop.loop.commands.start": {
+    "package": {
+      "name": "Loop",
+      "version": "3.8.1-20231117-175130",
+      "settingsAttributes": []
+    },
+    "jar": "bot-command-loop-3.8.1-20231117-175130.jar",
+    "sample_node": {
+      "uid": "4d0028b5-43b6-4185-92de-1471ae775755",
+      "commandName": "loop.commands.start",
+      "packageName": "Loop",
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "loopType",
+          "value": {
+            "type": "STRING",
+            "string": "ITERATOR"
+          }
+        },
+        {
+          "name": "iterator",
+          "returnTo": {
+            "type": "VARIABLE",
+            "variableName": "lListFileItem"
+          },
+          "attributes": [
+            {
+              "name": "list",
+              "value": {
+                "type": "VARIABLE",
+                "variableName": "lFileList"
+              }
+            },
+            {
+              "name": "forOptions",
+              "value": {
+                "type": "STRING",
+                "string": "all"
+              }
+            }
+          ],
+          "value": {
+            "type": "ITERATOR",
+            "iteratorName": "list.iterators.list",
+            "packageName": "List"
+          }
+        }
+      ]
+    }
+  },
+  "DataTable.getNumberOfRows": {
+    "package": {
+      "name": "DataTable",
+      "version": "4.12.1",
+      "settingsAttributes": []
+    },
+    "jar": "bot-command-table-4.12.1.jar",
+    "sample_node": {
+      "uid": "f73172ef-2e0a-4007-8805-f41fef48b6a2",
+      "commandName": "getNumberOfRows",
+      "packageName": "DataTable",
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "table",
+          "value": {
+            "type": "VARIABLE",
+            "variableName": "tTempTblData"
+          }
+        },
+        {
+          "name": "rowCountSelection",
+          "value": {
+            "type": "STRING",
+            "string": "totalRowSelection"
+          }
+        }
+      ],
+      "returnTo": {
+        "type": "VARIABLE",
+        "variableName": "nTempResultTableSize"
+      }
+    }
+  },
+  "Folder.createFolder": {
+    "package": {
+      "name": "Folder",
+      "version": "6.12.1",
+      "settingsAttributes": []
+    },
+    "jar": "bot-command-folder-6.12.1.jar",
+    "sample_node": {
+      "uid": "526dd357-b303-428f-aac0-fd1722c6066d",
+      "commandName": "createFolder",
+      "packageName": "Folder",
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "folderPath",
+          "value": {
+            "type": "STRING",
+            "expression": "$dictConfig{BaseFolderPath}$"
+          }
+        },
+        {
+          "name": "isOverwrite",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": false
+          }
+        }
+      ]
+    }
+  },
+  "Excel_MS.OpenSpreadsheet": {
+    "package": {
+      "name": "Excel_MS",
+      "version": "6.21.7",
+      "settingsAttributes": []
+    },
+    "jar": "bot-command-msexcel-6.21.7.jar",
+    "sample_node": {
+      "uid": "ef6a6ba0-324e-4969-af1c-437de899ff0d",
+      "commandName": "OpenSpreadsheet",
+      "packageName": "Excel_MS",
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "excelSourceOption",
+          "value": {
+            "type": "STRING",
+            "string": "desktopfilepath"
+          }
+        },
+        {
+          "name": "filePath",
+          "value": {
+            "type": "FILE",
+            "expression": "file://$sHpcmContainerMappingFile$"
+          }
+        },
+        {
+          "name": "containsHeader",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": false
+          }
+        },
+        {
+          "name": "isSpecificSheet",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": false
+          }
+        },
+        {
+          "name": "fileAccessMode",
+          "value": {
+            "type": "STRING",
+            "string": "EDIT"
+          }
+        },
+        {
+          "name": "isSecure",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": false
+          }
+        },
+        {
+          "name": "loadAddIns",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": false
+          }
+        },
+        {
+          "name": "excludeHiddenSheets",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": false
+          }
+        },
+        {
+          "name": "containsChart",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": false
+          }
+        }
+      ],
+      "returnTo": {
+        "type": "SESSION",
+        "sessionName": {
+          "type": "STRING",
+          "string": "Default"
+        },
+        "sessionTarget": "LOCAL"
+      }
+    }
+  },
+  "MessageBox.messageBox": {
+    "package": {
+      "name": "MessageBox",
+      "version": "3.8.1",
+      "settingsAttributes": []
+    },
+    "jar": "bot-command-messagebox-3.8.1.jar",
+    "sample_node": {
+      "uid": "46fabd2b-ed1e-438f-a823-d7af4867a388",
+      "commandName": "messageBox",
+      "packageName": "MessageBox",
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "title",
+          "value": {
+            "type": "STRING",
+            "string": "Delete Files"
+          }
+        },
+        {
+          "name": "content",
+          "value": {
+            "type": "STRING",
+            "expression": "$nErrorLineNumber.Number:toString$ - $sErrorMessage$"
+          }
+        },
+        {
+          "name": "scrollLines",
+          "value": {
+            "type": "NUMBER",
+            "number": "30"
+          }
+        },
+        {
+          "name": "closeMsgBox",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": true
+          }
+        },
+        {
+          "name": "timeOut",
+          "value": {
+            "type": "NUMBER",
+            "number": "3"
+          }
+        }
+      ]
+    }
+  },
+  "Loop.loop.commands.break": {
+    "package": {
+      "name": "Loop",
+      "version": "3.10.0-20251030-061555",
+      "settingsAttributes": []
+    },
+    "jar": "bot-command-loop-3.10.0-20251030-061555.jar",
+    "sample_node": {
+      "uid": "af3edb40-70c6-441b-a64e-4c6885571079",
+      "commandName": "loop.commands.break",
+      "packageName": "Loop",
+      "disabled": false
+    }
+  },
+  "Email.sendMail": {
+    "package": {
+      "name": "Email",
+      "version": "3.33.5",
+      "settingsAttributes": []
+    },
+    "jar": "bot-command-email-3.33.5.jar",
+    "sample_node": {
+      "uid": "0db45d8d-2ca4-4fbe-b032-8790cb603644",
+      "commandName": "sendMail",
+      "packageName": "Email",
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "toAddress",
+          "value": {
+            "type": "STRING",
+            "expression": "$sEmailTo$"
+          }
+        },
+        {
+          "name": "cc",
+          "value": {
+            "type": "STRING",
+            "expression": "$sEmailCc$"
+          }
+        },
+        {
+          "name": "bcc",
+          "value": {
+            "type": "STRING",
+            "string": ""
+          }
+        },
+        {
+          "name": "subject",
+          "value": {
+            "type": "STRING",
+            "expression": "$sEmailSubject$"
+          }
+        },
+        {
+          "name": "attachmentsFilePath",
+          "value": {
+            "type": "FILE",
+            "expression": "file://$sAttachmentPath$"
+          }
+        },
+        {
+          "name": "ensureAttachmentsExist",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": false
+          }
+        },
+        {
+          "name": "bodyFormat",
+          "value": {
+            "type": "STRING",
+            "string": "HTML"
+          }
+        },
+        {
+          "name": "message",
+          "value": {
+            "type": "STRING",
+            "expression": "$sEmailBody$"
+          }
+        },
+        {
+          "name": "goGreen",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": false
+          }
+        },
+        {
+          "name": "serverType",
+          "value": {
+            "type": "STRING",
+            "string": "OUTLOOK"
+          }
+        }
+      ]
+    }
+  },
+  "File.copyFiles": {
+    "package": {
+      "name": "File",
+      "version": "6.11.0",
+      "settingsAttributes": []
+    },
+    "jar": "bot-command-file-6.11.0.jar",
+    "sample_node": {
+      "uid": "bd3ce9b6-6e0e-4d3e-90af-df97cd2829c5",
+      "commandName": "copyFiles",
+      "packageName": "File",
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "sourceFilePath",
+          "value": {
+            "type": "FILE",
+            "expression": "file://$sConfigFolder$/GTK_Spplier_Mapping.xlsx"
+          }
+        },
+        {
+          "name": "destinationPath",
+          "value": {
+            "type": "STRING",
+            "expression": "$sBaseFolderPath$/UserConfig/GTK_Spplier_Mapping.xlsx"
+          }
+        },
+        {
+          "name": "isOverwrite",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": true
+          }
+        },
+        {
+          "name": "isParallel",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": false
+          }
+        },
+        {
+          "name": "isSize",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": false
+          }
+        },
+        {
+          "name": "isDate",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": false
+          }
+        }
+      ]
+    }
+  }
+}

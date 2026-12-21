@@ -1,0 +1,7927 @@
+{
+  "model_version": "2.0.0",
+  "training_sources": [
+    "Exp1",
+    "Exp1.zip",
+    "Export.20261119_165806..zip"
+  ],
+  "packages": {
+    "WLM": {
+      "name": "WLM",
+      "version": "2.15.2",
+      "jar": "bot-command-wlm-2.15.2.jar",
+      "settingsAttributes": []
+    },
+    "Excel": {
+      "name": "Excel",
+      "version": "6.23.15",
+      "jar": "bot-command-poi-6.23.15.jar",
+      "settingsAttributes": []
+    },
+    "Logger": {
+      "name": "Logger",
+      "version": "1.1.0-20230124-104548",
+      "jar": "Logger-1.1.0-20230124-104548.jar",
+      "settingsAttributes": []
+    },
+    "List": {
+      "name": "List",
+      "version": "2.16.2",
+      "jar": "bot-command-list-2.16.2.jar",
+      "settingsAttributes": []
+    },
+    "Number": {
+      "name": "Number",
+      "version": "3.9.1",
+      "jar": "bot-command-number-3.9.1.jar",
+      "settingsAttributes": []
+    },
+    "HPI-Global-Datatable": {
+      "name": "HPI-Global-Datatable",
+      "version": "1.0.4-20250616-112114",
+      "jar": "HPI-Global-Datatable-1.0.4-20250616-112114.jar",
+      "settingsAttributes": []
+    },
+    "Record": {
+      "name": "Record",
+      "version": "1.11.0",
+      "jar": "bot-command-record-1.11.0.jar",
+      "settingsAttributes": []
+    },
+    "If": {
+      "name": "If",
+      "version": "3.1.0-20211011-141741",
+      "jar": "bot-command-if-3.1.0-20211011-141741.jar",
+      "settingsAttributes": []
+    },
+    "CsvTxt": {
+      "name": "CsvTxt",
+      "version": "2.13.0",
+      "jar": "bot-command-csvtxt-2.13.0.jar",
+      "settingsAttributes": []
+    },
+    "ErrorHandler": {
+      "name": "ErrorHandler",
+      "version": "2.8.0-20211011-141720",
+      "jar": "bot-command-error-handler-2.8.0-20211011-141720.jar",
+      "settingsAttributes": []
+    },
+    "SharePoint": {
+      "name": "SharePoint",
+      "version": "2.6.0",
+      "jar": "bot-command-sharepoint-2.6.0.jar",
+      "settingsAttributes": []
+    },
+    "TaskBot": {
+      "name": "TaskBot",
+      "version": "2.2.0-20211016-070434",
+      "jar": "bot-command-task-2.2.0-20211016-070434.jar",
+      "settingsAttributes": []
+    },
+    "System": {
+      "name": "System",
+      "version": "3.5.0-20211013-180046",
+      "jar": "bot-command-system-3.5.0-20211013-180046.jar",
+      "settingsAttributes": []
+    },
+    "File": {
+      "name": "File",
+      "version": "6.11.0",
+      "jar": "bot-command-file-6.11.0.jar",
+      "settingsAttributes": []
+    },
+    "HPI-Global-O365Email": {
+      "name": "HPI-Global-O365Email",
+      "version": "4.0.3-20250317-103759",
+      "jar": "HPI-Global-O365Email-4.0.3-20250317-103759.jar",
+      "settingsAttributes": []
+    },
+    "Boolean": {
+      "name": "Boolean",
+      "version": "2.2.0-20211011-141617",
+      "jar": "bot-command-boolean-2.2.0-20211011-141617.jar",
+      "settingsAttributes": []
+    },
+    "Loop": {
+      "name": "Loop",
+      "version": "3.8.1-20231117-175130",
+      "jar": "bot-command-loop-3.8.1-20231117-175130.jar",
+      "settingsAttributes": []
+    },
+    "Application": {
+      "name": "Application",
+      "version": "3.11.2",
+      "jar": "bot-command-application-3.11.2.jar",
+      "settingsAttributes": []
+    },
+    "Dictionary": {
+      "name": "Dictionary",
+      "version": "3.16.2",
+      "jar": "bot-command-dictionary-3.16.2.jar",
+      "settingsAttributes": []
+    },
+    "Excel_MS": {
+      "name": "Excel_MS",
+      "version": "6.23.1",
+      "jar": "bot-command-msexcel-6.23.1.jar",
+      "settingsAttributes": []
+    },
+    "Step": {
+      "name": "Step",
+      "version": "2.7.0",
+      "jar": "bot-command-step-2.7.0.jar",
+      "settingsAttributes": []
+    },
+    "DataTable": {
+      "name": "DataTable",
+      "version": "4.12.1",
+      "jar": "bot-command-table-4.12.1.jar",
+      "settingsAttributes": []
+    },
+    "Window": {
+      "name": "Window",
+      "version": "5.14.1",
+      "jar": "bot-command-window-5.14.1.jar",
+      "settingsAttributes": []
+    },
+    "Comment": {
+      "name": "Comment",
+      "version": "2.17.0",
+      "jar": "bot-command-comment-2.17.0.jar",
+      "settingsAttributes": []
+    },
+    "String": {
+      "name": "String",
+      "version": "5.12.6",
+      "jar": "bot-command-string-5.12.6.jar",
+      "settingsAttributes": []
+    },
+    "Delay": {
+      "name": "Delay",
+      "version": "3.10.0",
+      "jar": "bot-command-delay-3.10.0.jar",
+      "settingsAttributes": []
+    },
+    "Email": {
+      "name": "Email",
+      "version": "3.33.5",
+      "jar": "bot-command-email-3.33.5.jar",
+      "settingsAttributes": []
+    },
+    "DLL": {
+      "name": "DLL",
+      "version": "6.12.1",
+      "jar": "bot-command-rundll-6.12.1.jar",
+      "settingsAttributes": []
+    },
+    "Framework": {
+      "name": "Framework",
+      "version": "1.0.6-20220930-152735",
+      "jar": "Framework-1.0.6-20220930-152735.jar",
+      "settingsAttributes": []
+    },
+    "SystemVariablesPackage": {
+      "name": "SystemVariablesPackage",
+      "version": "2.0.4-20201005-084352",
+      "jar": "System_Variables-2.0.4-20201005-084352.jar",
+      "settingsAttributes": []
+    },
+    "Database": {
+      "name": "Database",
+      "version": "5.4.0",
+      "jar": "bot-command-database-5.4.0.jar",
+      "settingsAttributes": []
+    },
+    "Screen": {
+      "name": "Screen",
+      "version": "2.4.0-20211011-142133",
+      "jar": "bot-command-screen-2.4.0-20211011-142133.jar",
+      "settingsAttributes": []
+    },
+    "Folder": {
+      "name": "Folder",
+      "version": "6.13.0",
+      "jar": "bot-command-folder-6.13.0.jar",
+      "settingsAttributes": []
+    },
+    "Datetime": {
+      "name": "Datetime",
+      "version": "2.16.1",
+      "jar": "bot-command-datetime-2.16.1.jar",
+      "settingsAttributes": []
+    },
+    "MessageBox": {
+      "name": "MessageBox",
+      "version": "3.8.1",
+      "jar": "bot-command-messagebox-3.8.1.jar",
+      "settingsAttributes": []
+    },
+    "HP.DPA.Database.Activity": {
+      "name": "HP.DPA.Database.Activity",
+      "version": "1.0.1-20250218-204904",
+      "jar": "HP.DPA.Database.Activity-1.0.1-20250218-204904.jar",
+      "settingsAttributes": []
+    },
+    "HPI-Global-Reusable-Components": {
+      "name": "HPI-Global-Reusable-Components",
+      "version": "1.0.7-20250108-143736",
+      "jar": "HPI-Global-Reusable-Components-1.0.7-20250108-143736.jar",
+      "settingsAttributes": []
+    },
+    "Utils": {
+      "name": "Utils",
+      "version": "1.0.4-20200329-180246",
+      "jar": "Utils-1.0.4-20200329-180246.jar",
+      "settingsAttributes": []
+    },
+    "HPI-Global-Excel": {
+      "name": "HPI-Global-Excel",
+      "version": "1.1.4-20250723-132019",
+      "jar": "HPI-Global-Excel-1.1.4-20250723-132019.jar",
+      "settingsAttributes": []
+    }
+  },
+  "actions": {
+    "Comment.Comment": {
+      "package": "Comment",
+      "command": "Comment",
+      "attributes": [
+        "comment"
+      ],
+      "sample": {
+        "commandName": "Comment",
+        "packageName": "Comment",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "comment",
+            "value": {
+              "type": "STRING",
+              "string": "===================================================================="
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "ErrorHandler.try": {
+      "package": "ErrorHandler",
+      "command": "try",
+      "attributes": [],
+      "sample": {
+        "commandName": "try",
+        "packageName": "ErrorHandler",
+        "disabled": false
+      },
+      "has_return": false
+    },
+    "Application.runApp": {
+      "package": "Application",
+      "command": "runApp",
+      "attributes": [
+        "filePath",
+        "startInPath",
+        "parameters"
+      ],
+      "sample": {
+        "commandName": "runApp",
+        "packageName": "Application",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "filePath",
+            "value": {
+              "type": "FILE",
+              "string": "file://taskkill.exe"
+            }
+          },
+          {
+            "name": "startInPath",
+            "value": {
+              "type": "STRING",
+              "string": ""
+            }
+          },
+          {
+            "name": "parameters",
+            "value": {
+              "type": "STRING",
+              "expression": "/F /IM $sExeName$ /T"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "ErrorHandler.catch": {
+      "package": "ErrorHandler",
+      "command": "catch",
+      "attributes": [
+        "exceptionType"
+      ],
+      "sample": {
+        "commandName": "catch",
+        "packageName": "ErrorHandler",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "exceptionType",
+            "value": {
+              "type": "EXCEPTION",
+              "exceptionName": "BotException",
+              "packageName": "ErrorHandler"
+            }
+          }
+        ],
+        "returns": {
+          "errorMessage": {
+            "type": "VARIABLE",
+            "variableName": "sErrorMessage"
+          },
+          "errorLineNumber": {
+            "type": "VARIABLE",
+            "variableName": "nErrorLineNumber"
+          }
+        }
+      },
+      "has_return": true
+    },
+    "Logger.log": {
+      "package": "Logger",
+      "command": "log",
+      "attributes": [
+        "logType",
+        "logMessage",
+        "reference"
+      ],
+      "sample": {
+        "commandName": "log",
+        "packageName": "Logger",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "logType",
+            "value": {
+              "type": "STRING",
+              "string": "INFO"
+            }
+          },
+          {
+            "name": "logMessage",
+            "value": {
+              "type": "STRING",
+              "string": "In Performer, Assigning all parameters"
+            }
+          },
+          {
+            "name": "reference",
+            "value": {
+              "type": "STRING",
+              "string": ""
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "String.assign": {
+      "package": "String",
+      "command": "assign",
+      "attributes": [
+        "sourceString"
+      ],
+      "sample": {
+        "commandName": "assign",
+        "packageName": "String",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceString",
+            "value": {
+              "type": "STRING",
+              "expression": "$iDictConfig{BaseFolderPath}$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "iBaseFolderPath"
+        }
+      },
+      "has_return": true
+    },
+    "Number.assignToNumber": {
+      "package": "Number",
+      "command": "assignToNumber",
+      "attributes": [
+        "input"
+      ],
+      "sample": {
+        "commandName": "assignToNumber",
+        "packageName": "Number",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "input",
+            "value": {
+              "type": "NUMBER",
+              "expression": "$iDictConfig{WW_Legal_HP_PolyIngestion_TotalFileSizeThresholdinMB}.String:toNumber$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "nTempVariable"
+        }
+      },
+      "has_return": true
+    },
+    "Dictionary.put": {
+      "package": "Dictionary",
+      "command": "put",
+      "attributes": [
+        "sourceMap",
+        "key",
+        "varOrManual",
+        "subtype",
+        "stringVal"
+      ],
+      "sample": {
+        "commandName": "put",
+        "packageName": "Dictionary",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceMap",
+            "value": {
+              "type": "VARIABLE",
+              "variableName": "dHpcmMappingConfig"
+            }
+          },
+          {
+            "name": "key",
+            "value": {
+              "type": "STRING",
+              "string": "ContainerName"
+            }
+          },
+          {
+            "name": "varOrManual",
+            "value": {
+              "type": "STRING",
+              "string": "Manual"
+            }
+          },
+          {
+            "name": "subtype",
+            "value": {
+              "type": "STRING",
+              "string": "String"
+            }
+          },
+          {
+            "name": "stringVal",
+            "value": {
+              "type": "STRING",
+              "expression": "$iHpcmContainerNumber$"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "If.if": {
+      "package": "If",
+      "command": "if",
+      "attributes": [
+        "condition"
+      ],
+      "sample": {
+        "commandName": "if",
+        "packageName": "If",
+        "disabled": false,
+        "attributes": [
+          {
+            "attributes": [
+              {
+                "name": "variable",
+                "value": {
+                  "type": "STRING",
+                  "expression": "$sManagePath$"
+                }
+              },
+              {
+                "name": "operator",
+                "value": {
+                  "type": "STRING",
+                  "string": "EQ"
+                }
+              },
+              {
+                "name": "value",
+                "value": {
+                  "type": "STRING",
+                  "string": "sites"
+                }
+              },
+              {
+                "name": "matchCase",
+                "value": {
+                  "type": "BOOLEAN",
+                  "boolean": true
+                }
+              },
+              {
+                "name": "isIgnoreCarriage",
+                "value": {
+                  "type": "BOOLEAN",
+                  "boolean": false
+                }
+              }
+            ],
+            "name": "condition",
+            "value": {
+              "type": "CONDITIONAL",
+              "conditionalName": "stringVariable",
+              "packageName": "String"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "SharePoint.Authentication": {
+      "package": "SharePoint",
+      "command": "Authentication",
+      "attributes": [
+        "authType",
+        "connection",
+        "api",
+        "options",
+        "subdomain",
+        "siteName",
+        "isTeams"
+      ],
+      "sample": {
+        "commandName": "Authentication",
+        "packageName": "SharePoint",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "authType",
+            "value": {
+              "type": "STRING",
+              "string": "AuthenticateViaControlRoom"
+            }
+          },
+          {
+            "name": "connection",
+            "value": {
+              "type": "OAUTHCONNECTION",
+              "oauthConnection": {
+                "connectionName": "Global_SharePoint_Connection_Unattended",
+                "isShared": true
+              }
+            }
+          },
+          {
+            "name": "api",
+            "value": {
+              "type": "STRING",
+              "string": "sharePointAPI"
+            }
+          },
+          {
+            "name": "options",
+            "value": {
+              "type": "STRING",
+              "string": "cloud"
+            }
+          },
+          {
+            "name": "subdomain",
+            "value": {
+              "type": "STRING",
+              "expression": "$iDictConfig{SharepointSubDomain}$"
+            }
+          },
+          {
+            "name": "siteName",
+            "value": {
+              "type": "STRING",
+              "expression": "$iDictConfig{SharepointSiteName}$"
+            }
+          },
+          {
+            "name": "isTeams",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "sSpSession"
+        }
+      },
+      "has_return": true
+    },
+    "If.elseIf": {
+      "package": "If",
+      "command": "elseIf",
+      "attributes": [
+        "condition"
+      ],
+      "sample": {
+        "commandName": "elseIf",
+        "packageName": "If",
+        "disabled": false,
+        "attributes": [
+          {
+            "attributes": [
+              {
+                "name": "variable",
+                "value": {
+                  "type": "STRING",
+                  "expression": "$sManagePath$"
+                }
+              },
+              {
+                "name": "operator",
+                "value": {
+                  "type": "STRING",
+                  "string": "EQ"
+                }
+              },
+              {
+                "name": "value",
+                "value": {
+                  "type": "STRING",
+                  "string": "teams"
+                }
+              },
+              {
+                "name": "matchCase",
+                "value": {
+                  "type": "BOOLEAN",
+                  "boolean": true
+                }
+              },
+              {
+                "name": "isIgnoreCarriage",
+                "value": {
+                  "type": "BOOLEAN",
+                  "boolean": false
+                }
+              }
+            ],
+            "name": "condition",
+            "value": {
+              "type": "CONDITIONAL",
+              "conditionalName": "stringVariable",
+              "packageName": "String"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "TaskBot.runTask": {
+      "package": "TaskBot",
+      "command": "runTask",
+      "attributes": [
+        "taskbot",
+        "repeatOption",
+        "delayNextRepetition",
+        "continueOnError"
+      ],
+      "sample": {
+        "commandName": "runTask",
+        "packageName": "TaskBot",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "taskbot",
+            "value": {
+              "type": "TASKBOT",
+              "taskbotInput": {
+                "type": "DICTIONARY",
+                "dictionary": [
+                  {
+                    "key": "iBaseFolderPath",
+                    "value": {
+                      "type": "STRING",
+                      "expression": "$iBaseFolderPath$"
+                    }
+                  },
+                  {
+                    "key": "dHpRmMappingConfig",
+                    "value": {
+                      "type": "DICTIONARY",
+                      "expression": "$dHpcmMappingConfig$"
+                    }
+                  },
+                  {
+                    "key": "sSpSession",
+                    "value": {
+                      "type": "SESSION",
+                      "expression": "$sSpSession$"
+                    }
+                  }
+                ]
+              },
+              "taskbotFile": {
+                "type": "FILE",
+                "string": "repository:///Automation%20Anywhere/Bots/Legal/Records%20Management/Records%20Management/PolyRecordsIngestion_Performer_WW_44/Tasks/SubTasks/CreateFolderStructure"
+              }
+            }
+          },
+          {
+            "name": "repeatOption",
+            "value": {
+              "type": "STRING",
+              "string": "DO_NOT_REPEAT"
+            }
+          },
+          {
+            "name": "delayNextRepetition",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "continueOnError",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "DICTIONARY",
+          "dictionary": [
+            {
+              "key": "sContainerName",
+              "value": {
+                "type": "VARIABLE",
+                "variableName": "oContainerName"
+              }
+            }
+          ]
+        }
+      },
+      "has_return": true
+    },
+    "SharePoint.ListFiles": {
+      "package": "SharePoint",
+      "command": "ListFiles",
+      "attributes": [
+        "siteType",
+        "folderPath",
+        "filterBy",
+        "session"
+      ],
+      "sample": {
+        "commandName": "ListFiles",
+        "packageName": "SharePoint",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "siteType",
+            "value": {
+              "type": "STRING",
+              "string": "Default"
+            }
+          },
+          {
+            "name": "folderPath",
+            "value": {
+              "type": "STRING",
+              "expression": "Shared Documents/$iBusiness$/$iRegion$/$iCountry$/$iRecordType$/New"
+            }
+          },
+          {
+            "name": "filterBy",
+            "value": {
+              "type": "STRING",
+              "string": "allFiles"
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "expression": "$sSpSession$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "lFileList"
+        }
+      },
+      "has_return": true
+    },
+    "List.listSize": {
+      "package": "List",
+      "command": "listSize",
+      "attributes": [
+        "sourceList"
+      ],
+      "sample": {
+        "commandName": "listSize",
+        "packageName": "List",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceList",
+            "value": {
+              "type": "VARIABLE",
+              "variableName": "lFileList"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "iTotalFileCount"
+        }
+      },
+      "has_return": true
+    },
+    "String.replace": {
+      "package": "String",
+      "command": "replace",
+      "attributes": [
+        "sourceString",
+        "find",
+        "isCaseSensitive",
+        "isRegularExpression",
+        "startIndex",
+        "count",
+        "replaceWith"
+      ],
+      "sample": {
+        "commandName": "replace",
+        "packageName": "String",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceString",
+            "value": {
+              "type": "STRING",
+              "expression": "$sDbConnectionString$"
+            }
+          },
+          {
+            "name": "find",
+            "value": {
+              "type": "STRING",
+              "string": "{{ServerName}},{{Port}}"
+            }
+          },
+          {
+            "name": "isCaseSensitive",
+            "value": {
+              "type": "STRING",
+              "string": "true"
+            }
+          },
+          {
+            "name": "isRegularExpression",
+            "value": {
+              "type": "STRING",
+              "string": "false"
+            }
+          },
+          {
+            "name": "startIndex",
+            "value": {
+              "type": "NUMBER",
+              "number": "1"
+            }
+          },
+          {
+            "name": "count",
+            "value": {
+              "type": "NUMBER",
+              "number": "-1"
+            }
+          },
+          {
+            "name": "replaceWith",
+            "value": {
+              "type": "STRING",
+              "expression": "$@gGDBA_DB_Server$,$@gGDBA_DB_Port.Number:toString$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "sDbConnectionString"
+        }
+      },
+      "has_return": true
+    },
+    "Framework.getCredential": {
+      "package": "Framework",
+      "command": "getCredential",
+      "attributes": [
+        "credential"
+      ],
+      "sample": {
+        "commandName": "getCredential",
+        "packageName": "Framework",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "credential",
+            "value": {
+              "type": "CREDENTIAL",
+              "credential": {
+                "name": "gGDBA_DB_Creds",
+                "lockerName": "Global_DB_Locker",
+                "attributeName": "DBUsername"
+              }
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "sDbUserName"
+        }
+      },
+      "has_return": true
+    },
+    "Database.connect": {
+      "package": "Database",
+      "command": "connect",
+      "attributes": [
+        "connectionMode",
+        "connectionOption",
+        "connectionURL",
+        "use64BitDriver",
+        "isUserDefinedDriver"
+      ],
+      "sample": {
+        "commandName": "connect",
+        "packageName": "Database",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "connectionMode",
+            "value": {
+              "type": "STRING",
+              "string": "DEFAULT"
+            }
+          },
+          {
+            "name": "connectionOption",
+            "value": {
+              "type": "STRING",
+              "string": "text"
+            }
+          },
+          {
+            "name": "connectionURL",
+            "value": {
+              "type": "STRING",
+              "expression": "$sDbConnectionString$"
+            }
+          },
+          {
+            "name": "use64BitDriver",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "isUserDefinedDriver",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "sSqlSession"
+        }
+      },
+      "has_return": true
+    },
+    "Loop.loop.commands.start": {
+      "package": "Loop",
+      "command": "loop.commands.start",
+      "attributes": [
+        "loopType",
+        "iterator"
+      ],
+      "sample": {
+        "commandName": "loop.commands.start",
+        "packageName": "Loop",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "loopType",
+            "value": {
+              "type": "STRING",
+              "string": "ITERATOR"
+            }
+          },
+          {
+            "name": "iterator",
+            "returnTo": {
+              "type": "VARIABLE",
+              "variableName": "lListFileItem"
+            },
+            "attributes": [
+              {
+                "name": "list",
+                "value": {
+                  "type": "VARIABLE",
+                  "variableName": "lFileList"
+                }
+              },
+              {
+                "name": "forOptions",
+                "value": {
+                  "type": "STRING",
+                  "string": "all"
+                }
+              }
+            ],
+            "value": {
+              "type": "ITERATOR",
+              "iteratorName": "list.iterators.list",
+              "packageName": "List"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Database.exportToDataTable": {
+      "package": "Database",
+      "command": "exportToDataTable",
+      "attributes": [
+        "query",
+        "session"
+      ],
+      "sample": {
+        "commandName": "exportToDataTable",
+        "packageName": "Database",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "query",
+            "value": {
+              "type": "STRING",
+              "expression": "$sDbQuery$"
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "expression": "$sSqlSession$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "tTempTblData"
+        }
+      },
+      "has_return": true
+    },
+    "DataTable.getNumberOfRows": {
+      "package": "DataTable",
+      "command": "getNumberOfRows",
+      "attributes": [
+        "table",
+        "rowCountSelection"
+      ],
+      "sample": {
+        "commandName": "getNumberOfRows",
+        "packageName": "DataTable",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "table",
+            "value": {
+              "type": "VARIABLE",
+              "variableName": "tTempTblData"
+            }
+          },
+          {
+            "name": "rowCountSelection",
+            "value": {
+              "type": "STRING",
+              "string": "totalRowSelection"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "nTempResultTableSize"
+        }
+      },
+      "has_return": true
+    },
+    "Step.step": {
+      "package": "Step",
+      "command": "step",
+      "attributes": [
+        "title"
+      ],
+      "sample": {
+        "commandName": "step",
+        "packageName": "Step",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "title",
+            "value": {
+              "type": "STRING",
+              "string": "Get External ID from Sharepoint"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "String.split": {
+      "package": "String",
+      "command": "split",
+      "attributes": [
+        "sourceString",
+        "delimiter",
+        "isCaseSensitive",
+        "substrings"
+      ],
+      "sample": {
+        "commandName": "split",
+        "packageName": "String",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceString",
+            "value": {
+              "type": "STRING",
+              "expression": "$lListFileItem{Name}$"
+            }
+          },
+          {
+            "name": "delimiter",
+            "value": {
+              "type": "STRING",
+              "string": "."
+            }
+          },
+          {
+            "name": "isCaseSensitive",
+            "value": {
+              "type": "STRING",
+              "string": "false"
+            }
+          },
+          {
+            "name": "substrings",
+            "value": {
+              "type": "STRING",
+              "string": "ALL"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "lFileSplitOutput"
+        }
+      },
+      "has_return": true
+    },
+    "Record.updateColumn": {
+      "package": "Record",
+      "command": "updateColumn",
+      "attributes": [
+        "sourceRecord",
+        "updateColumnBy",
+        "columnName",
+        "columnType",
+        "typeStringVal"
+      ],
+      "sample": {
+        "commandName": "updateColumn",
+        "packageName": "Record",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceRecord",
+            "value": {
+              "type": "VARIABLE",
+              "variableName": "recTableData"
+            }
+          },
+          {
+            "name": "updateColumnBy",
+            "value": {
+              "type": "STRING",
+              "string": "Name"
+            }
+          },
+          {
+            "name": "columnName",
+            "value": {
+              "type": "STRING",
+              "string": "HPCM_Container_Number"
+            }
+          },
+          {
+            "name": "columnType",
+            "value": {
+              "type": "STRING",
+              "string": "String"
+            }
+          },
+          {
+            "name": "typeStringVal",
+            "value": {
+              "type": "STRING",
+              "expression": "$iHpcmContainerNumber$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "recTableData"
+        }
+      },
+      "has_return": true
+    },
+    "Datetime.toString": {
+      "package": "Datetime",
+      "command": "toString",
+      "attributes": [
+        "source",
+        "selectPattern",
+        "patternInput"
+      ],
+      "sample": {
+        "commandName": "toString",
+        "packageName": "Datetime",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "source",
+            "value": {
+              "type": "DATETIME",
+              "expression": "$System:Date$"
+            }
+          },
+          {
+            "name": "selectPattern",
+            "value": {
+              "type": "STRING",
+              "string": "CUSTOM"
+            }
+          },
+          {
+            "name": "patternInput",
+            "value": {
+              "type": "STRING",
+              "string": "yyyy-MM-dd hh:mm:ss"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "sTempStringVariable"
+        }
+      },
+      "has_return": true
+    },
+    "SharePoint.DownloadFile": {
+      "package": "SharePoint",
+      "command": "DownloadFile",
+      "attributes": [
+        "siteType",
+        "filePath",
+        "destinationFolder",
+        "session"
+      ],
+      "sample": {
+        "commandName": "DownloadFile",
+        "packageName": "SharePoint",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "siteType",
+            "value": {
+              "type": "STRING",
+              "string": "Default"
+            }
+          },
+          {
+            "name": "filePath",
+            "value": {
+              "type": "STRING",
+              "expression": "Shared Documents/$iBusiness$/$iRegion$/$iCountry$/$iRecordType$/New/$lListFileItem{Name}$"
+            }
+          },
+          {
+            "name": "destinationFolder",
+            "value": {
+              "type": "STRING",
+              "expression": "$iBaseFolderPath$\\$oContainerName$\\Output"
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "expression": "$sSpSession$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "dFilesDownload"
+        }
+      },
+      "has_return": true
+    },
+    "File.renameFiles": {
+      "package": "File",
+      "command": "renameFiles",
+      "attributes": [
+        "filePath",
+        "newFileName",
+        "isSize",
+        "isDate"
+      ],
+      "sample": {
+        "commandName": "renameFiles",
+        "packageName": "File",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "filePath",
+            "value": {
+              "type": "FILE",
+              "expression": "file://$iBaseFolderPath$/$oContainerName$/Output/$lListFileItem{Name}$"
+            }
+          },
+          {
+            "name": "newFileName",
+            "value": {
+              "type": "STRING",
+              "expression": "$lListFileItem{UniqueId}$$sFileExtension.String:trim$"
+            }
+          },
+          {
+            "name": "isSize",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "isDate",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "List.addItem": {
+      "package": "List",
+      "command": "addItem",
+      "attributes": [
+        "sourceList",
+        "listItem",
+        "itemPosition"
+      ],
+      "sample": {
+        "commandName": "addItem",
+        "packageName": "List",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceList",
+            "value": {
+              "type": "VARIABLE",
+              "variableName": "lDownloadedFileList"
+            }
+          },
+          {
+            "name": "listItem",
+            "value": {
+              "type": "VARIABLE",
+              "variableName": "sTmpFileName"
+            }
+          },
+          {
+            "name": "itemPosition",
+            "value": {
+              "type": "STRING",
+              "string": "END"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "If.else": {
+      "package": "If",
+      "command": "else",
+      "attributes": [],
+      "sample": {
+        "commandName": "else",
+        "packageName": "If",
+        "disabled": false
+      },
+      "has_return": false
+    },
+    "DataTable.insertRow": {
+      "package": "DataTable",
+      "command": "insertRow",
+      "attributes": [
+        "table",
+        "positionSelection",
+        "rowRecord"
+      ],
+      "sample": {
+        "commandName": "insertRow",
+        "packageName": "DataTable",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "table",
+            "value": {
+              "type": "VARIABLE",
+              "variableName": "oDtExceptionFiles"
+            }
+          },
+          {
+            "name": "positionSelection",
+            "value": {
+              "type": "STRING",
+              "string": "firstPosition"
+            }
+          },
+          {
+            "name": "rowRecord",
+            "value": {
+              "type": "VARIABLE",
+              "variableName": "rExceptionFiles"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Dictionary.get": {
+      "package": "Dictionary",
+      "command": "get",
+      "attributes": [
+        "sourceMap",
+        "key"
+      ],
+      "sample": {
+        "commandName": "get",
+        "packageName": "Dictionary",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceMap",
+            "value": {
+              "type": "VARIABLE",
+              "variableName": "dSpMetaData"
+            }
+          },
+          {
+            "name": "key",
+            "value": {
+              "type": "STRING",
+              "string": "sSpMetaData"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "sSpMetaDataJson"
+        }
+      },
+      "has_return": true
+    },
+    "DataTable.deleteRow": {
+      "package": "DataTable",
+      "command": "deleteRow",
+      "attributes": [
+        "table",
+        "inputPosition"
+      ],
+      "sample": {
+        "commandName": "deleteRow",
+        "packageName": "DataTable",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "table",
+            "value": {
+              "type": "VARIABLE",
+              "variableName": "dtFileDownloadData"
+            }
+          },
+          {
+            "name": "inputPosition",
+            "value": {
+              "type": "NUMBER",
+              "number": "0"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "HP.DPA.Database.Activity.BulkUpload": {
+      "package": "HP.DPA.Database.Activity",
+      "command": "BulkUpload",
+      "attributes": [
+        "Data",
+        "ConString",
+        "Username",
+        "Password",
+        "TableName",
+        "IsFlushFill",
+        "ColumnMapping"
+      ],
+      "sample": {
+        "commandName": "BulkUpload",
+        "packageName": "HP.DPA.Database.Activity",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "Data",
+            "value": {
+              "type": "TABLE",
+              "expression": "$dtFileDownloadData$"
+            }
+          },
+          {
+            "name": "ConString",
+            "value": {
+              "type": "STRING",
+              "expression": "jdbc:sqlserver://$@gGDBA_DB_Server$:$@gGDBA_DB_Port.Number:toString$;DatabaseName=$@gGDBA_DB_Name$;encrypt=true;trustServerCertificate=true;"
+            }
+          },
+          {
+            "name": "Username",
+            "value": {
+              "type": "CREDENTIAL",
+              "credential": {
+                "name": "gGDBA_DB_Creds",
+                "lockerName": "Global_DB_Locker",
+                "attributeName": "DBUsername"
+              }
+            }
+          },
+          {
+            "name": "Password",
+            "value": {
+              "type": "CREDENTIAL",
+              "credential": {
+                "name": "gGDBA_DB_Creds",
+                "lockerName": "Global_DB_Locker",
+                "attributeName": "DBPassword"
+              }
+            }
+          },
+          {
+            "name": "TableName",
+            "value": {
+              "type": "STRING",
+              "string": "WW_Legal_HPPolyRecordIngestion"
+            }
+          },
+          {
+            "name": "IsFlushFill",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "ColumnMapping",
+            "value": {
+              "type": "TABLE",
+              "table": {
+                "schema": [
+                  {
+                    "name": "Source",
+                    "type": "STRING"
+                  },
+                  {
+                    "name": "Destination",
+                    "type": "STRING"
+                  }
+                ],
+                "rows": [
+                  {
+                    "values": [
+                      {
+                        "type": "STRING",
+                        "string": "HPCM_Container_Number"
+                      },
+                      {
+                        "type": "STRING",
+                        "string": "HPCM_Container_Number"
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "type": "STRING",
+                        "string": "FullFilename"
+                      },
+                      {
+                        "type": "STRING",
+                        "string": "FullFilename"
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "type": "STRING",
+                        "string": "ExternalID"
+                      },
+                      {
+                        "type": "STRING",
+                        "string": "ExternalID"
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "type": "STRING",
+                        "string": "Filepath"
+                      },
+                      {
+                        "type": "STRING",
+                        "string": "Filepath"
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "type": "STRING",
+                        "string": "TStatus"
+                      },
+                      {
+                        "type": "STRING",
+                        "string": "TStatus"
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "type": "STRING",
+                        "string": "Dos_File"
+                      },
+                      {
+                        "type": "STRING",
+                        "string": "Dos_File"
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "type": "STRING",
+                        "string": "CreatedOn"
+                      },
+                      {
+                        "type": "STRING",
+                        "string": "CreatedOn"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "returns": {
+          "result": {
+            "type": "VARIABLE",
+            "variableName": "bBulkInserintoDb"
+          },
+          "errorMessage": {
+            "type": "VARIABLE",
+            "variableName": "sDownloadException"
+          }
+        }
+      },
+      "has_return": true
+    },
+    "Database.insertUpdateDelete": {
+      "package": "Database",
+      "command": "insertUpdateDelete",
+      "attributes": [
+        "query",
+        "session"
+      ],
+      "sample": {
+        "commandName": "insertUpdateDelete",
+        "packageName": "Database",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "query",
+            "value": {
+              "type": "STRING",
+              "expression": "UPDATE dbo.WW_Legal_HPPolyRecordIngestion SET TStatus='ZipFileGenerated' , ZipFileName='$dZipValue$'  Where Dos_File='$dZipFileKeyName$' and Filepath='$sTempFilePath$'"
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "expression": "$sSqlSession$"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "DataTable.writeToFile": {
+      "package": "DataTable",
+      "command": "writeToFile",
+      "attributes": [
+        "sourceTable",
+        "filePath",
+        "createDirectories",
+        "appendToExistingFile",
+        "rowDelimiter",
+        "columnDelimiter",
+        "encoding"
+      ],
+      "sample": {
+        "commandName": "writeToFile",
+        "packageName": "DataTable",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceTable",
+            "value": {
+              "type": "VARIABLE",
+              "variableName": "dtFileDownloadData"
+            }
+          },
+          {
+            "name": "filePath",
+            "value": {
+              "type": "FILE",
+              "expression": "file://$iBaseFolderPath$/$oContainerName$/Ref/TableData.csv"
+            }
+          },
+          {
+            "name": "createDirectories",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          },
+          {
+            "name": "appendToExistingFile",
+            "value": {
+              "type": "STRING",
+              "string": "overwrite"
+            }
+          },
+          {
+            "name": "rowDelimiter",
+            "value": {
+              "type": "STRING",
+              "string": "NEW_LINE"
+            }
+          },
+          {
+            "name": "columnDelimiter",
+            "value": {
+              "type": "STRING",
+              "string": "COMMA"
+            }
+          },
+          {
+            "name": "encoding",
+            "value": {
+              "type": "STRING",
+              "string": "UTF-8-WITHOUT-BOM"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Database.disconnect": {
+      "package": "Database",
+      "command": "disconnect",
+      "attributes": [
+        "dosaveData",
+        "session"
+      ],
+      "sample": {
+        "commandName": "disconnect",
+        "packageName": "Database",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "dosaveData",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "expression": "$sSqlSession$"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "CsvTxt.OpenCSVTXT": {
+      "package": "CsvTxt",
+      "command": "OpenCSVTXT",
+      "attributes": [
+        "session",
+        "filePath",
+        "containsHeader",
+        "delimeter",
+        "trimLeadingSpace",
+        "trimTrailingSpace",
+        "encoding"
+      ],
+      "sample": {
+        "commandName": "OpenCSVTXT",
+        "packageName": "CsvTxt",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "session",
+            "value": {
+              "type": "STRING",
+              "string": "Default"
+            }
+          },
+          {
+            "name": "filePath",
+            "value": {
+              "type": "FILE",
+              "expression": "file://$iBaseFolderPath$/$oContainerName$/Ref/ExceptionReport.csv"
+            }
+          },
+          {
+            "name": "containsHeader",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          },
+          {
+            "name": "delimeter",
+            "value": {
+              "type": "STRING",
+              "string": "comma"
+            }
+          },
+          {
+            "name": "trimLeadingSpace",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          },
+          {
+            "name": "trimTrailingSpace",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          },
+          {
+            "name": "encoding",
+            "value": {
+              "type": "STRING",
+              "string": "UTF-8"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "CsvTxt.ReadFromCsvTxt": {
+      "package": "CsvTxt",
+      "command": "ReadFromCsvTxt",
+      "attributes": [
+        "session"
+      ],
+      "sample": {
+        "commandName": "ReadFromCsvTxt",
+        "packageName": "CsvTxt",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "session",
+            "value": {
+              "type": "STRING",
+              "string": "Default"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "dtExeptionReport"
+        }
+      },
+      "has_return": true
+    },
+    "CsvTxt.CloseCsvTxt": {
+      "package": "CsvTxt",
+      "command": "CloseCsvTxt",
+      "attributes": [
+        "session"
+      ],
+      "sample": {
+        "commandName": "CloseCsvTxt",
+        "packageName": "CsvTxt",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "session",
+            "value": {
+              "string": "Default",
+              "type": "STRING"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "ErrorHandler.throw": {
+      "package": "ErrorHandler",
+      "command": "throw",
+      "attributes": [
+        "message",
+        "exceptionType"
+      ],
+      "sample": {
+        "commandName": "throw",
+        "packageName": "ErrorHandler",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "message",
+            "value": {
+              "type": "STRING",
+              "expression": "$sErrorMessage$"
+            }
+          },
+          {
+            "name": "exceptionType",
+            "value": {
+              "type": "EXCEPTION",
+              "exceptionName": "BotException",
+              "packageName": "ErrorHandler"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Folder.createFolder": {
+      "package": "Folder",
+      "command": "createFolder",
+      "attributes": [
+        "folderPath",
+        "isOverwrite"
+      ],
+      "sample": {
+        "commandName": "createFolder",
+        "packageName": "Folder",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "folderPath",
+            "value": {
+              "type": "STRING",
+              "expression": "$dictConfig{BaseFolderPath}$"
+            }
+          },
+          {
+            "name": "isOverwrite",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Excel_MS.OpenSpreadsheet": {
+      "package": "Excel_MS",
+      "command": "OpenSpreadsheet",
+      "attributes": [
+        "excelSourceOption",
+        "filePath",
+        "containsHeader",
+        "isSpecificSheet",
+        "fileAccessMode",
+        "isSecure",
+        "loadAddIns",
+        "excludeHiddenSheets",
+        "containsChart"
+      ],
+      "sample": {
+        "commandName": "OpenSpreadsheet",
+        "packageName": "Excel_MS",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "excelSourceOption",
+            "value": {
+              "type": "STRING",
+              "string": "desktopfilepath"
+            }
+          },
+          {
+            "name": "filePath",
+            "value": {
+              "type": "FILE",
+              "expression": "file://$sHpcmContainerMappingFile$"
+            }
+          },
+          {
+            "name": "containsHeader",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "isSpecificSheet",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "fileAccessMode",
+            "value": {
+              "type": "STRING",
+              "string": "EDIT"
+            }
+          },
+          {
+            "name": "isSecure",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "loadAddIns",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "excludeHiddenSheets",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "containsChart",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "SESSION",
+          "sessionName": {
+            "type": "STRING",
+            "string": "Default"
+          },
+          "sessionTarget": "LOCAL"
+        }
+      },
+      "has_return": true
+    },
+    "Excel_MS.removeBlankRows": {
+      "package": "Excel_MS",
+      "command": "removeBlankRows",
+      "attributes": [
+        "fromBeginningOfTheSheet",
+        "toEndOfTheFilledSheet",
+        "session"
+      ],
+      "sample": {
+        "commandName": "removeBlankRows",
+        "packageName": "Excel_MS",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "fromBeginningOfTheSheet",
+            "value": {
+              "string": "BeginningOfSheet",
+              "type": "STRING"
+            }
+          },
+          {
+            "name": "toEndOfTheFilledSheet",
+            "value": {
+              "string": "EndOfSheet",
+              "type": "STRING"
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "sessionName": {
+                "string": "Default",
+                "type": "STRING"
+              },
+              "type": "SESSION"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Excel_MS.getWorksheetAsDataTable": {
+      "package": "Excel_MS",
+      "command": "getWorksheetAsDataTable",
+      "attributes": [
+        "sheetSelection",
+        "containsHeader",
+        "readOption",
+        "session"
+      ],
+      "sample": {
+        "commandName": "getWorksheetAsDataTable",
+        "packageName": "Excel_MS",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sheetSelection",
+            "value": {
+              "type": "STRING",
+              "string": "ActiveWorksheet"
+            }
+          },
+          {
+            "name": "containsHeader",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          },
+          {
+            "name": "readOption",
+            "value": {
+              "type": "STRING",
+              "string": "READ_CELL_VALUE"
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "sessionName": {
+                "type": "STRING",
+                "string": "Default"
+              }
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "tExcelWorksheetData"
+        }
+      },
+      "has_return": true
+    },
+    "Excel_MS.CloseSpreadsheet": {
+      "package": "Excel_MS",
+      "command": "CloseSpreadsheet",
+      "attributes": [
+        "isSave",
+        "session"
+      ],
+      "sample": {
+        "commandName": "CloseSpreadsheet",
+        "packageName": "Excel_MS",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "isSave",
+            "value": {
+              "boolean": true,
+              "type": "BOOLEAN"
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "sessionName": {
+                "string": "Default",
+                "type": "STRING"
+              },
+              "type": "SESSION"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "DataTable.insertColumn": {
+      "package": "DataTable",
+      "command": "insertColumn",
+      "attributes": [
+        "toTable",
+        "positionSelected",
+        "insertColumnSelection",
+        "customColumnName",
+        "columnType",
+        "defaultValueString"
+      ],
+      "sample": {
+        "commandName": "insertColumn",
+        "packageName": "DataTable",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "toTable",
+            "value": {
+              "type": "VARIABLE",
+              "variableName": "tExcelWorksheetData"
+            }
+          },
+          {
+            "name": "positionSelected",
+            "value": {
+              "type": "STRING",
+              "string": "lastPosition"
+            }
+          },
+          {
+            "name": "insertColumnSelection",
+            "value": {
+              "type": "STRING",
+              "string": "custom"
+            }
+          },
+          {
+            "name": "customColumnName",
+            "value": {
+              "type": "STRING",
+              "expression": "$sColumnName$"
+            }
+          },
+          {
+            "name": "columnType",
+            "value": {
+              "type": "STRING",
+              "string": "String"
+            }
+          },
+          {
+            "name": "defaultValueString",
+            "value": {
+              "type": "STRING",
+              "string": ""
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "HPI-Global-Datatable.UpdateRowItemInDatatable": {
+      "package": "HPI-Global-Datatable",
+      "command": "UpdateRowItemInDatatable",
+      "attributes": [
+        "passedTable",
+        "passedRowIndex",
+        "columnName",
+        "newValue"
+      ],
+      "sample": {
+        "commandName": "UpdateRowItemInDatatable",
+        "packageName": "HPI-Global-Datatable",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "passedTable",
+            "value": {
+              "type": "TABLE",
+              "expression": "$tExcelWorksheetData$"
+            }
+          },
+          {
+            "name": "passedRowIndex",
+            "value": {
+              "type": "NUMBER",
+              "expression": "$nRowIndex$"
+            }
+          },
+          {
+            "name": "columnName",
+            "value": {
+              "type": "STRING",
+              "expression": "$sColumnName$"
+            }
+          },
+          {
+            "name": "newValue",
+            "value": {
+              "type": "STRING",
+              "expression": "$lFileList.List:size.Number:toString$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "tExcelWorksheetData"
+        }
+      },
+      "has_return": true
+    },
+    "WLM.InsertWorkItem": {
+      "package": "WLM",
+      "command": "InsertWorkItem",
+      "attributes": [
+        "value"
+      ],
+      "sample": {
+        "commandName": "InsertWorkItem",
+        "packageName": "WLM",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "value",
+            "value": {
+              "type": "WORKITEM",
+              "queueName": "PolyRecordsIngestion_WW_Queue_44",
+              "record": {
+                "schema": [
+                  {
+                    "name": "HPCM Container Number",
+                    "type": "STRING"
+                  },
+                  {
+                    "name": "Business",
+                    "type": "STRING"
+                  },
+                  {
+                    "name": "Region",
+                    "type": "STRING"
+                  },
+                  {
+                    "name": "Country",
+                    "type": "STRING"
+                  },
+                  {
+                    "name": "Record Type",
+                    "type": "STRING"
+                  },
+                  {
+                    "name": "Folder path",
+                    "type": "STRING"
+                  }
+                ],
+                "values": [
+                  {
+                    "type": "STRING",
+                    "expression": "$rTableRowRecord{\"HPCM Container Number\"}$"
+                  },
+                  {
+                    "type": "STRING",
+                    "expression": "$rTableRowRecord{Business}$"
+                  },
+                  {
+                    "type": "STRING",
+                    "expression": "$rTableRowRecord{Region}$"
+                  },
+                  {
+                    "type": "STRING",
+                    "expression": "$rTableRowRecord{Country}$"
+                  },
+                  {
+                    "type": "STRING",
+                    "expression": "$rTableRowRecord{\"Record Type\"}$"
+                  },
+                  {
+                    "type": "STRING",
+                    "expression": "$rTableRowRecord{\"Folder path\"}$"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Number.increment": {
+      "package": "Number",
+      "command": "increment",
+      "attributes": [
+        "source",
+        "by"
+      ],
+      "sample": {
+        "commandName": "increment",
+        "packageName": "Number",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "source",
+            "value": {
+              "type": "NUMBER",
+              "expression": "$nRowIndex$"
+            }
+          },
+          {
+            "name": "by",
+            "value": {
+              "type": "NUMBER",
+              "number": "1"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "nRowIndex"
+        }
+      },
+      "has_return": true
+    },
+    "HPI-Global-Datatable.FilterDatatable": {
+      "package": "HPI-Global-Datatable",
+      "command": "FilterDatatable",
+      "attributes": [
+        "passedTable",
+        "columnName",
+        "filterValue",
+        "isExactMatch"
+      ],
+      "sample": {
+        "commandName": "FilterDatatable",
+        "packageName": "HPI-Global-Datatable",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "passedTable",
+            "value": {
+              "type": "TABLE",
+              "expression": "$tExcelWorksheetData$"
+            }
+          },
+          {
+            "name": "columnName",
+            "value": {
+              "type": "STRING",
+              "expression": "$sColumnName$"
+            }
+          },
+          {
+            "name": "filterValue",
+            "value": {
+              "type": "STRING",
+              "string": "0"
+            }
+          },
+          {
+            "name": "isExactMatch",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "tEmptyNewFolder"
+        }
+      },
+      "has_return": true
+    },
+    "HPI-Global-Reusable-Components.PowershellCommand": {
+      "package": "HPI-Global-Reusable-Components",
+      "command": "PowershellCommand",
+      "attributes": [
+        "psCommand"
+      ],
+      "sample": {
+        "commandName": "PowershellCommand",
+        "packageName": "HPI-Global-Reusable-Components",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "psCommand",
+            "value": {
+              "type": "STRING",
+              "expression": "'$spBaseFolderName$'.Substring(0,'$spBaseFolderName$'.LastIndexOf('/')+1)+'BOTProcessed'"
+            }
+          }
+        ],
+        "returns": {
+          "result": {
+            "type": "VARIABLE",
+            "variableName": "spBaseFolderName"
+          },
+          "isSuccess": {
+            "type": "VARIABLE",
+            "variableName": "isSuccess"
+          },
+          "exceptionMessage": {
+            "type": "VARIABLE",
+            "variableName": "sErrorMessage"
+          }
+        }
+      },
+      "has_return": true
+    },
+    "Utils.stringtodate": {
+      "package": "Utils",
+      "command": "stringtodate",
+      "attributes": [
+        "datestring",
+        "format"
+      ],
+      "sample": {
+        "commandName": "stringtodate",
+        "packageName": "Utils",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "datestring",
+            "value": {
+              "type": "STRING",
+              "expression": "$toBeDeletedtableRow{CreatedOn}.String:trim$"
+            }
+          },
+          {
+            "name": "format",
+            "value": {
+              "type": "STRING",
+              "string": "MM/dd/yyyy"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "tRecordCreatedOn"
+        }
+      },
+      "has_return": true
+    },
+    "Boolean.assign": {
+      "package": "Boolean",
+      "command": "assign",
+      "attributes": [
+        "source",
+        "userDefined"
+      ],
+      "sample": {
+        "commandName": "assign",
+        "packageName": "Boolean",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "source",
+            "value": {
+              "type": "STRING",
+              "string": "constant"
+            }
+          },
+          {
+            "name": "userDefined",
+            "value": {
+              "type": "STRING",
+              "string": "false"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "bFileDeleted"
+        }
+      },
+      "has_return": true
+    },
+    "SharePoint.DeleteFile": {
+      "package": "SharePoint",
+      "command": "DeleteFile",
+      "attributes": [
+        "siteType",
+        "filePath",
+        "session"
+      ],
+      "sample": {
+        "commandName": "DeleteFile",
+        "packageName": "SharePoint",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "siteType",
+            "value": {
+              "type": "STRING",
+              "string": "Default"
+            }
+          },
+          {
+            "name": "filePath",
+            "value": {
+              "type": "STRING",
+              "expression": "$sFileName$"
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "expression": "$sessSharepoint$"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "DLL.RunCSharpDLL_V1": {
+      "package": "DLL",
+      "command": "RunCSharpDLL_V1",
+      "attributes": [
+        "session",
+        "nameSpace",
+        "className",
+        "functionName",
+        "dllParamEntryList",
+        "runFunctionInBackground"
+      ],
+      "sample": {
+        "commandName": "RunCSharpDLL_V1",
+        "packageName": "DLL",
+        "disabled": true,
+        "attributes": [
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "expression": "$sDllSession$"
+            }
+          },
+          {
+            "name": "nameSpace",
+            "value": {
+              "type": "STRING",
+              "string": "GTK"
+            }
+          },
+          {
+            "name": "className",
+            "value": {
+              "type": "STRING",
+              "string": "GTKValidation"
+            }
+          },
+          {
+            "name": "functionName",
+            "value": {
+              "type": "STRING",
+              "string": "GetSupplierDetails"
+            }
+          },
+          {
+            "name": "dllParamEntryList",
+            "value": {
+              "type": "LIST",
+              "list": [
+                {
+                  "type": "DICTIONARY",
+                  "dictionary": [
+                    {
+                      "key": "paramName",
+                      "value": {
+                        "type": "STRING",
+                        "string": "SharepointFolder"
+                      }
+                    },
+                    {
+                      "key": "paramType",
+                      "value": {
+                        "type": "STRING",
+                        "string": "System.String"
+                      }
+                    },
+                    {
+                      "key": "stringValue",
+                      "value": {
+                        "type": "STRING",
+                        "expression": "$sSharepointFolder$"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "DICTIONARY",
+                  "dictionary": [
+                    {
+                      "key": "paramName",
+                      "value": {
+                        "type": "STRING",
+                        "string": "Commodity"
+                      }
+                    },
+                    {
+                      "key": "paramType",
+                      "value": {
+                        "type": "STRING",
+                        "string": "System.String"
+                      }
+                    },
+                    {
+                      "key": "stringValue",
+                      "value": {
+                        "type": "STRING",
+                        "expression": "$sCommodityName$"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "DICTIONARY",
+                  "dictionary": [
+                    {
+                      "key": "paramName",
+                      "value": {
+                        "type": "STRING",
+                        "string": "DBConnectionString"
+                      }
+                    },
+                    {
+                      "key": "paramType",
+                      "value": {
+                        "type": "STRING",
+                        "string": "System.String"
+                      }
+                    },
+                    {
+                      "key": "stringValue",
+                      "value": {
+                        "type": "STRING",
+                        "expression": "$sDbConnectionString$"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "name": "runFunctionInBackground",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "dSupplierDetails"
+        }
+      },
+      "has_return": true
+    },
+    "SharePoint.ListFolders": {
+      "package": "SharePoint",
+      "command": "ListFolders",
+      "attributes": [
+        "siteType",
+        "folderPath",
+        "filterBy",
+        "folderName",
+        "session"
+      ],
+      "sample": {
+        "commandName": "ListFolders",
+        "packageName": "SharePoint",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "siteType",
+            "value": {
+              "type": "STRING",
+              "string": "Default"
+            }
+          },
+          {
+            "name": "folderPath",
+            "value": {
+              "type": "STRING",
+              "expression": "$sSpArchiveFolderPath$"
+            }
+          },
+          {
+            "name": "filterBy",
+            "value": {
+              "type": "STRING",
+              "string": "folderName"
+            }
+          },
+          {
+            "name": "folderName",
+            "value": {
+              "type": "STRING",
+              "expression": "$sSharepointCommodityFolder$"
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "expression": "$sSharepointSession$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "lTempList"
+        }
+      },
+      "has_return": true
+    },
+    "SharePoint.CreateFolder": {
+      "package": "SharePoint",
+      "command": "CreateFolder",
+      "attributes": [
+        "siteType",
+        "parentPath",
+        "folderName",
+        "session"
+      ],
+      "sample": {
+        "commandName": "CreateFolder",
+        "packageName": "SharePoint",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "siteType",
+            "value": {
+              "type": "STRING",
+              "string": "Default"
+            }
+          },
+          {
+            "name": "parentPath",
+            "value": {
+              "type": "STRING",
+              "expression": "$sSpArchiveFolderPath$"
+            }
+          },
+          {
+            "name": "folderName",
+            "value": {
+              "type": "STRING",
+              "expression": "$sSharepointCommodityFolder$"
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "expression": "$sSharepointSession$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "sTempVariable"
+        }
+      },
+      "has_return": true
+    },
+    "List.get": {
+      "package": "List",
+      "command": "get",
+      "attributes": [
+        "sourceList",
+        "itemPositionNumber"
+      ],
+      "sample": {
+        "commandName": "get",
+        "packageName": "List",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceList",
+            "value": {
+              "type": "VARIABLE",
+              "variableName": "lSpFileData"
+            }
+          },
+          {
+            "name": "itemPositionNumber",
+            "value": {
+              "type": "NUMBER",
+              "number": "0"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "dFileDataItem"
+        }
+      },
+      "has_return": true
+    },
+    "File.deleteFiles": {
+      "package": "File",
+      "command": "deleteFiles",
+      "attributes": [
+        "filePath",
+        "isParallelDelete",
+        "isSize",
+        "isDate"
+      ],
+      "sample": {
+        "commandName": "deleteFiles",
+        "packageName": "File",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "filePath",
+            "value": {
+              "type": "FILE",
+              "expression": "file://$sBaseFolderPath$/MasterFiles/$sPricingTemplateMaster$"
+            }
+          },
+          {
+            "name": "isParallelDelete",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "isSize",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "isDate",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "String.subString": {
+      "package": "String",
+      "command": "subString",
+      "attributes": [
+        "sourceString",
+        "startIndex",
+        "subStringLength",
+        "returnBlankIfRangeNotFound"
+      ],
+      "sample": {
+        "commandName": "subString",
+        "packageName": "String",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceString",
+            "value": {
+              "type": "STRING",
+              "expression": "$sSupplierFileName$"
+            }
+          },
+          {
+            "name": "startIndex",
+            "value": {
+              "type": "NUMBER",
+              "number": "1"
+            }
+          },
+          {
+            "name": "subStringLength",
+            "value": {
+              "type": "NUMBER",
+              "expression": "$sSupplierFileName.String:length$ - $sFileExtension.String:trim.String:length$"
+            }
+          },
+          {
+            "name": "returnBlankIfRangeNotFound",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "sFileNameWithoutExtension"
+        }
+      },
+      "has_return": true
+    },
+    "Excel_MS.SaveAs": {
+      "package": "Excel_MS",
+      "command": "SaveAs",
+      "attributes": [
+        "filePath",
+        "isOverwrite",
+        "session"
+      ],
+      "sample": {
+        "commandName": "SaveAs",
+        "packageName": "Excel_MS",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "filePath",
+            "value": {
+              "type": "FILE",
+              "expression": "file://$sBaseFolderPath$/SupplierFiles/$sCommodityName$/$sSupplierName$/$sFileNameWithoutExtension$.xlsx"
+            }
+          },
+          {
+            "name": "isOverwrite",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "expression": "$sExcelSession$"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "SharePoint.UploadFile": {
+      "package": "SharePoint",
+      "command": "UploadFile",
+      "attributes": [
+        "siteType",
+        "folderPath",
+        "fileName",
+        "fileContent",
+        "session"
+      ],
+      "sample": {
+        "commandName": "UploadFile",
+        "packageName": "SharePoint",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "siteType",
+            "value": {
+              "type": "STRING",
+              "string": "Default"
+            }
+          },
+          {
+            "name": "folderPath",
+            "value": {
+              "type": "STRING",
+              "expression": "$sSpArchiveFolderPath$/$sSharepointCommodityFolder$/$sSharepointFolder.String:trim$"
+            }
+          },
+          {
+            "name": "fileName",
+            "value": {
+              "type": "STRING",
+              "expression": "$sFileNameWithoutExtension.String:trim$-$sCurrentDateTime.String:trim$$sFileExtension.String:trim$"
+            }
+          },
+          {
+            "name": "fileContent",
+            "value": {
+              "type": "FILE",
+              "expression": "file://$sBaseFolderPath$/SupplierFiles/$sCommodityName$/$sSupplierName$/$sSupplierFileName.String:trim$"
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "expression": "$sSharepointSession$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "sTempVariable"
+        }
+      },
+      "has_return": true
+    },
+    "Database.store": {
+      "package": "Database",
+      "command": "store",
+      "attributes": [
+        "query",
+        "entryList",
+        "doExport",
+        "session"
+      ],
+      "sample": {
+        "commandName": "store",
+        "packageName": "Database",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "query",
+            "value": {
+              "type": "STRING",
+              "string": "WW_Finance_GTKRPT_InsertShipmentFileMaster"
+            }
+          },
+          {
+            "name": "entryList",
+            "value": {
+              "type": "LIST",
+              "list": [
+                {
+                  "type": "DICTIONARY",
+                  "dictionary": [
+                    {
+                      "key": "inOrOutParamter",
+                      "value": {
+                        "type": "STRING",
+                        "string": "Input"
+                      }
+                    },
+                    {
+                      "key": "parametername",
+                      "value": {
+                        "type": "STRING",
+                        "string": "@SupplierFileName"
+                      }
+                    },
+                    {
+                      "key": "parametervalue",
+                      "value": {
+                        "type": "STRING",
+                        "expression": "$sSupplierFileName$"
+                      }
+                    },
+                    {
+                      "key": "outputParamType",
+                      "value": {
+                        "type": "STRING",
+                        "string": "LONGVARCHAR"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "DICTIONARY",
+                  "dictionary": [
+                    {
+                      "key": "inOrOutParamter",
+                      "value": {
+                        "type": "STRING",
+                        "string": "Input"
+                      }
+                    },
+                    {
+                      "key": "parametername",
+                      "value": {
+                        "type": "STRING",
+                        "string": "@SupplierID"
+                      }
+                    },
+                    {
+                      "key": "parametervalue",
+                      "value": {
+                        "type": "STRING",
+                        "expression": "$sSupplierId$"
+                      }
+                    },
+                    {
+                      "key": "outputParamType",
+                      "value": {
+                        "type": "STRING",
+                        "string": "INTEGER"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "DICTIONARY",
+                  "dictionary": [
+                    {
+                      "key": "inOrOutParamter",
+                      "value": {
+                        "type": "STRING",
+                        "string": "Input"
+                      }
+                    },
+                    {
+                      "key": "parametername",
+                      "value": {
+                        "type": "STRING",
+                        "string": "@SupplierName"
+                      }
+                    },
+                    {
+                      "key": "parametervalue",
+                      "value": {
+                        "type": "STRING",
+                        "expression": "$sSupplierName$"
+                      }
+                    },
+                    {
+                      "key": "outputParamType",
+                      "value": {
+                        "type": "STRING",
+                        "string": "LONGVARCHAR"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "DICTIONARY",
+                  "dictionary": [
+                    {
+                      "key": "inOrOutParamter",
+                      "value": {
+                        "type": "STRING",
+                        "string": "Input"
+                      }
+                    },
+                    {
+                      "key": "parametername",
+                      "value": {
+                        "type": "STRING",
+                        "string": "@Commodity"
+                      }
+                    },
+                    {
+                      "key": "parametervalue",
+                      "value": {
+                        "type": "STRING",
+                        "expression": "$sCommodityName$"
+                      }
+                    },
+                    {
+                      "key": "outputParamType",
+                      "value": {
+                        "type": "STRING",
+                        "string": "LONGVARCHAR"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "DICTIONARY",
+                  "dictionary": [
+                    {
+                      "key": "inOrOutParamter",
+                      "value": {
+                        "type": "STRING",
+                        "string": "Input"
+                      }
+                    },
+                    {
+                      "key": "parametername",
+                      "value": {
+                        "type": "STRING",
+                        "string": "@FileSubmissionDate"
+                      }
+                    },
+                    {
+                      "key": "parametervalue",
+                      "value": {
+                        "type": "STRING",
+                        "expression": "$sFileSubmissionDate$"
+                      }
+                    },
+                    {
+                      "key": "outputParamType",
+                      "value": {
+                        "type": "STRING",
+                        "string": "LONGVARCHAR"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "DICTIONARY",
+                  "dictionary": [
+                    {
+                      "key": "inOrOutParamter",
+                      "value": {
+                        "type": "STRING",
+                        "string": "Input"
+                      }
+                    },
+                    {
+                      "key": "parametername",
+                      "value": {
+                        "type": "STRING",
+                        "string": "@FileReceivedStatus"
+                      }
+                    },
+                    {
+                      "key": "parametervalue",
+                      "value": {
+                        "type": "STRING",
+                        "string": "Received"
+                      }
+                    },
+                    {
+                      "key": "outputParamType",
+                      "value": {
+                        "type": "STRING",
+                        "string": "VARCHAR"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "DICTIONARY",
+                  "dictionary": [
+                    {
+                      "key": "inOrOutParamter",
+                      "value": {
+                        "type": "STRING",
+                        "string": "Input"
+                      }
+                    },
+                    {
+                      "key": "parametername",
+                      "value": {
+                        "type": "STRING",
+                        "string": "@TemplateLastUpdated"
+                      }
+                    },
+                    {
+                      "key": "parametervalue",
+                      "value": {
+                        "type": "STRING",
+                        "expression": "$sTemplateLastUpdated$"
+                      }
+                    },
+                    {
+                      "key": "outputParamType",
+                      "value": {
+                        "type": "STRING",
+                        "string": "LONGVARCHAR"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "DICTIONARY",
+                  "dictionary": [
+                    {
+                      "key": "inOrOutParamter",
+                      "value": {
+                        "type": "STRING",
+                        "string": "Output"
+                      }
+                    },
+                    {
+                      "key": "parametername",
+                      "value": {
+                        "type": "STRING",
+                        "string": "@NewShipmentFileID"
+                      }
+                    },
+                    {
+                      "key": "outputParamType",
+                      "value": {
+                        "type": "STRING",
+                        "string": "INTEGER"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "name": "doExport",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "expression": "$sSqlDbSession$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "DICTIONARY",
+          "dictionary": [
+            {
+              "key": "@NewShipmentFileID",
+              "value": {
+                "type": "VARIABLE",
+                "variableName": "nNewShipmentFileId"
+              }
+            }
+          ]
+        }
+      },
+      "has_return": true
+    },
+    "DLL.Open": {
+      "package": "DLL",
+      "command": "Open",
+      "attributes": [
+        "file"
+      ],
+      "sample": {
+        "commandName": "Open",
+        "packageName": "DLL",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "file",
+            "value": {
+              "type": "FILE",
+              "expression": "file://$sCustomDllPath$/GTK.dll"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "sDllSession"
+        }
+      },
+      "has_return": true
+    },
+    "DLL.Close": {
+      "package": "DLL",
+      "command": "Close",
+      "attributes": [
+        "session"
+      ],
+      "sample": {
+        "commandName": "Close",
+        "packageName": "DLL",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "expression": "$sDllSession$"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Framework.deleteOlderFiles": {
+      "package": "Framework",
+      "command": "deleteOlderFiles",
+      "attributes": [
+        "folderPath",
+        "threshold",
+        "deleteEmptyFolders"
+      ],
+      "sample": {
+        "commandName": "deleteOlderFiles",
+        "packageName": "Framework",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "folderPath",
+            "value": {
+              "type": "STRING",
+              "expression": "$sRemoteFolderPath$"
+            }
+          },
+          {
+            "name": "threshold",
+            "value": {
+              "type": "NUMBER",
+              "expression": "$nThreshold$"
+            }
+          },
+          {
+            "name": "deleteEmptyFolders",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "MessageBox.messageBox": {
+      "package": "MessageBox",
+      "command": "messageBox",
+      "attributes": [
+        "title",
+        "content",
+        "scrollLines",
+        "closeMsgBox",
+        "timeOut"
+      ],
+      "sample": {
+        "commandName": "messageBox",
+        "packageName": "MessageBox",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "title",
+            "value": {
+              "type": "STRING",
+              "string": "Delete Files"
+            }
+          },
+          {
+            "name": "content",
+            "value": {
+              "type": "STRING",
+              "expression": "$nErrorLineNumber.Number:toString$ - $sErrorMessage$"
+            }
+          },
+          {
+            "name": "scrollLines",
+            "value": {
+              "type": "NUMBER",
+              "number": "30"
+            }
+          },
+          {
+            "name": "closeMsgBox",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          },
+          {
+            "name": "timeOut",
+            "value": {
+              "type": "NUMBER",
+              "number": "3"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Loop.loop.commands.break": {
+      "package": "Loop",
+      "command": "loop.commands.break",
+      "attributes": [],
+      "sample": {
+        "commandName": "loop.commands.break",
+        "packageName": "Loop",
+        "disabled": false
+      },
+      "has_return": false
+    },
+    "TaskBot.stopTask": {
+      "package": "TaskBot",
+      "command": "stopTask",
+      "attributes": [],
+      "sample": {
+        "commandName": "stopTask",
+        "packageName": "TaskBot",
+        "disabled": false
+      },
+      "has_return": false
+    },
+    "Email.sendMail": {
+      "package": "Email",
+      "command": "sendMail",
+      "attributes": [
+        "toAddress",
+        "cc",
+        "bcc",
+        "subject",
+        "attachmentsFilePath",
+        "ensureAttachmentsExist",
+        "bodyFormat",
+        "message",
+        "goGreen",
+        "serverType"
+      ],
+      "sample": {
+        "commandName": "sendMail",
+        "packageName": "Email",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "toAddress",
+            "value": {
+              "type": "STRING",
+              "expression": "$sEmailTo$"
+            }
+          },
+          {
+            "name": "cc",
+            "value": {
+              "type": "STRING",
+              "expression": "$sEmailCc$"
+            }
+          },
+          {
+            "name": "bcc",
+            "value": {
+              "type": "STRING",
+              "string": ""
+            }
+          },
+          {
+            "name": "subject",
+            "value": {
+              "type": "STRING",
+              "expression": "$sEmailSubject$"
+            }
+          },
+          {
+            "name": "attachmentsFilePath",
+            "value": {
+              "type": "FILE",
+              "expression": "file://$sAttachmentPath$"
+            }
+          },
+          {
+            "name": "ensureAttachmentsExist",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "bodyFormat",
+            "value": {
+              "type": "STRING",
+              "string": "HTML"
+            }
+          },
+          {
+            "name": "message",
+            "value": {
+              "type": "STRING",
+              "expression": "$sEmailBody$"
+            }
+          },
+          {
+            "name": "goGreen",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "serverType",
+            "value": {
+              "type": "STRING",
+              "string": "OUTLOOK"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Window.SetTitle": {
+      "package": "Window",
+      "command": "SetTitle",
+      "attributes": [
+        "sourceWindow",
+        "filterType",
+        "newTitle"
+      ],
+      "sample": {
+        "commandName": "SetTitle",
+        "packageName": "Window",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceWindow",
+            "value": {
+              "type": "WINDOW",
+              "expression": "$pWinAaRunner$"
+            }
+          },
+          {
+            "name": "filterType",
+            "value": {
+              "type": "STRING",
+              "string": "StringValue"
+            }
+          },
+          {
+            "name": "newTitle",
+            "value": {
+              "type": "STRING",
+              "string": "Bot running..."
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Window.minimizeWindow": {
+      "package": "Window",
+      "command": "minimizeWindow",
+      "attributes": [
+        "window"
+      ],
+      "sample": {
+        "commandName": "minimizeWindow",
+        "packageName": "Window",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "window",
+            "value": {
+              "type": "WINDOW",
+              "expression": "$pWinAaRunner$"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "File.assign": {
+      "package": "File",
+      "command": "assign",
+      "attributes": [
+        "sourceFile"
+      ],
+      "sample": {
+        "commandName": "assign",
+        "packageName": "File",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceFile",
+            "value": {
+              "type": "FILE",
+              "expression": "file://$dConfig{LocalUserConfigPath}$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "fConfigFile"
+        }
+      },
+      "has_return": true
+    },
+    "Framework.getSystemDetails": {
+      "package": "Framework",
+      "command": "getSystemDetails",
+      "attributes": [
+        "detailType"
+      ],
+      "sample": {
+        "commandName": "getSystemDetails",
+        "packageName": "Framework",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "detailType",
+            "value": {
+              "type": "STRING",
+              "string": "User"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "sUser"
+        }
+      },
+      "has_return": true
+    },
+    "Framework.getSystemPaths": {
+      "package": "Framework",
+      "command": "getSystemPaths",
+      "attributes": [
+        "folderType"
+      ],
+      "sample": {
+        "commandName": "getSystemPaths",
+        "packageName": "Framework",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "folderType",
+            "value": {
+              "type": "STRING",
+              "string": "Documents"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "sDocumentsPath"
+        }
+      },
+      "has_return": true
+    },
+    "Excel.OpenSpreadsheet": {
+      "package": "Excel",
+      "command": "OpenSpreadsheet",
+      "attributes": [
+        "filePath",
+        "containsHeader",
+        "isSpecificSheet",
+        "sheetName",
+        "fileAccessMode",
+        "isSecure",
+        "session"
+      ],
+      "sample": {
+        "commandName": "OpenSpreadsheet",
+        "packageName": "Excel",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "filePath",
+            "value": {
+              "type": "FILE",
+              "expression": "$fConfigFile$"
+            }
+          },
+          {
+            "name": "containsHeader",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "isSpecificSheet",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          },
+          {
+            "name": "sheetName",
+            "value": {
+              "type": "STRING",
+              "string": "Common"
+            }
+          },
+          {
+            "name": "fileAccessMode",
+            "value": {
+              "type": "STRING",
+              "string": "EDIT"
+            }
+          },
+          {
+            "name": "isSecure",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "type": "STRING",
+              "string": "Default"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "SESSION",
+          "sessionName": {
+            "type": "STRING",
+            "string": "Default"
+          },
+          "sessionTarget": "LOCAL"
+        }
+      },
+      "has_return": true
+    },
+    "Excel.GetSingleCell": {
+      "package": "Excel",
+      "command": "GetSingleCell",
+      "attributes": [
+        "activeCell",
+        "cell",
+        "session"
+      ],
+      "sample": {
+        "commandName": "GetSingleCell",
+        "packageName": "Excel",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "activeCell",
+            "value": {
+              "type": "STRING",
+              "string": "false"
+            }
+          },
+          {
+            "name": "cell",
+            "value": {
+              "type": "STRING",
+              "string": "B2"
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "sessionName": {
+                "type": "STRING",
+                "string": "Default"
+              }
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "sSegment"
+        }
+      },
+      "has_return": true
+    },
+    "Excel.SetCell": {
+      "package": "Excel",
+      "command": "SetCell",
+      "attributes": [
+        "setCellType",
+        "cell",
+        "value",
+        "session"
+      ],
+      "sample": {
+        "commandName": "SetCell",
+        "packageName": "Excel",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "setCellType",
+            "value": {
+              "type": "STRING",
+              "string": "CELL"
+            }
+          },
+          {
+            "name": "cell",
+            "value": {
+              "type": "STRING",
+              "string": "A11"
+            }
+          },
+          {
+            "name": "value",
+            "value": {
+              "type": "STRING",
+              "expression": "$sCommonEmailConfiguration$"
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "sessionName": {
+                "type": "STRING",
+                "string": "Default"
+              }
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Excel.SaveSpreadSheet": {
+      "package": "Excel",
+      "command": "SaveSpreadSheet",
+      "attributes": [
+        "session",
+        "displayReadOnlyError"
+      ],
+      "sample": {
+        "commandName": "SaveSpreadSheet",
+        "packageName": "Excel",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "session",
+            "value": {
+              "sessionName": {
+                "string": "Default",
+                "type": "STRING"
+              },
+              "type": "SESSION"
+            }
+          },
+          {
+            "name": "displayReadOnlyError",
+            "value": {
+              "boolean": false,
+              "type": "BOOLEAN"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Excel.CloseSpreadsheet": {
+      "package": "Excel",
+      "command": "CloseSpreadsheet",
+      "attributes": [
+        "isSave",
+        "session"
+      ],
+      "sample": {
+        "commandName": "CloseSpreadsheet",
+        "packageName": "Excel",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "isSave",
+            "value": {
+              "boolean": true,
+              "type": "BOOLEAN"
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "sessionName": {
+                "string": "Default",
+                "type": "STRING"
+              },
+              "type": "SESSION"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Excel.GetMultipleCells": {
+      "package": "Excel",
+      "command": "GetMultipleCells",
+      "attributes": [
+        "loopSelection",
+        "session"
+      ],
+      "sample": {
+        "commandName": "GetMultipleCells",
+        "packageName": "Excel",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "loopSelection",
+            "value": {
+              "type": "STRING",
+              "string": "ALL_ROWS"
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "sessionName": {
+                "type": "STRING",
+                "string": "Default"
+              }
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "tDefaults"
+        }
+      },
+      "has_return": true
+    },
+    "String.trim": {
+      "package": "String",
+      "command": "trim",
+      "attributes": [
+        "sourceString",
+        "trimAtBeginning",
+        "trimAtEnd"
+      ],
+      "sample": {
+        "commandName": "trim",
+        "packageName": "String",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceString",
+            "value": {
+              "type": "STRING",
+              "expression": "$rDefault{Value}$"
+            }
+          },
+          {
+            "name": "trimAtBeginning",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          },
+          {
+            "name": "trimAtEnd",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "sTemp"
+        }
+      },
+      "has_return": true
+    },
+    "Framework.excelFormulaEvaluator": {
+      "package": "Framework",
+      "command": "excelFormulaEvaluator",
+      "attributes": [
+        "excelFilePath"
+      ],
+      "sample": {
+        "commandName": "excelFormulaEvaluator",
+        "packageName": "Framework",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "excelFilePath",
+            "value": {
+              "type": "FILE",
+              "expression": "$fConfigFile$"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Framework.initialize": {
+      "package": "Framework",
+      "command": "initialize",
+      "attributes": [
+        "configFile",
+        "environment"
+      ],
+      "sample": {
+        "commandName": "initialize",
+        "packageName": "Framework",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "configFile",
+            "value": {
+              "type": "FILE",
+              "expression": "$fConfigFile$"
+            }
+          },
+          {
+            "name": "environment",
+            "value": {
+              "type": "STRING",
+              "expression": "$@gEnvironment$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "dConfig"
+        }
+      },
+      "has_return": true
+    },
+    "Logger.start": {
+      "package": "Logger",
+      "command": "start",
+      "attributes": [
+        "configFile",
+        "updatedConfiguration"
+      ],
+      "sample": {
+        "commandName": "start",
+        "packageName": "Logger",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "configFile",
+            "value": {
+              "type": "FILE",
+              "string": "repository:///Automation%20Anywhere/Bots/Legal/Records%20Management/Records%20Management/PolyRecordsIngestion_Performer_WW_44/Docs/Config/log4aa.yaml"
+            }
+          },
+          {
+            "name": "updatedConfiguration",
+            "value": {
+              "type": "STRING",
+              "expression": "logFolder: $pDictLocalFolders{Log}$\nauditLogFileName: AuditLog_$pDictConfig{User}$\nerrorLogFileName: ErrorLog_$pDictConfig{User}$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "pStrCorrelationId"
+        }
+      },
+      "has_return": true
+    },
+    "ErrorHandler.finally": {
+      "package": "ErrorHandler",
+      "command": "finally",
+      "attributes": [],
+      "sample": {
+        "commandName": "finally",
+        "packageName": "ErrorHandler",
+        "disabled": false
+      },
+      "has_return": false
+    },
+    "Logger.end": {
+      "package": "Logger",
+      "command": "end",
+      "attributes": [],
+      "sample": {
+        "commandName": "end",
+        "packageName": "Logger",
+        "disabled": false
+      },
+      "has_return": false
+    },
+    "Folder.deleteFolder": {
+      "package": "Folder",
+      "command": "deleteFolder",
+      "attributes": [
+        "folderPath",
+        "isSize",
+        "isDate"
+      ],
+      "sample": {
+        "commandName": "deleteFolder",
+        "packageName": "Folder",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "folderPath",
+            "value": {
+              "type": "STRING",
+              "expression": "$sSaveAttachmentPath$/$sDbArchiveFolder$"
+            }
+          },
+          {
+            "name": "isSize",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "isDate",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "File.copyFiles": {
+      "package": "File",
+      "command": "copyFiles",
+      "attributes": [
+        "sourceFilePath",
+        "destinationPath",
+        "isOverwrite",
+        "isParallel",
+        "isSize",
+        "isDate"
+      ],
+      "sample": {
+        "commandName": "copyFiles",
+        "packageName": "File",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceFilePath",
+            "value": {
+              "type": "FILE",
+              "expression": "file://$sConfigFolder$/GTK_Spplier_Mapping.xlsx"
+            }
+          },
+          {
+            "name": "destinationPath",
+            "value": {
+              "type": "STRING",
+              "expression": "$sBaseFolderPath$/UserConfig/GTK_Spplier_Mapping.xlsx"
+            }
+          },
+          {
+            "name": "isOverwrite",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          },
+          {
+            "name": "isParallel",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "isSize",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "isDate",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Framework.getConfig": {
+      "package": "Framework",
+      "command": "getConfig",
+      "attributes": [
+        "configFile",
+        "environment"
+      ],
+      "sample": {
+        "commandName": "getConfig",
+        "packageName": "Framework",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "configFile",
+            "value": {
+              "type": "FILE",
+              "expression": "$fConfigFile$"
+            }
+          },
+          {
+            "name": "environment",
+            "value": {
+              "type": "STRING",
+              "expression": "$@gEnvironment$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "dProcessConfig"
+        }
+      },
+      "has_return": true
+    },
+    "Framework.getEmails": {
+      "package": "Framework",
+      "command": "getEmails",
+      "attributes": [
+        "configFile",
+        "environment"
+      ],
+      "sample": {
+        "commandName": "getEmails",
+        "packageName": "Framework",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "configFile",
+            "value": {
+              "type": "FILE",
+              "expression": "$fConfigFile$"
+            }
+          },
+          {
+            "name": "environment",
+            "value": {
+              "type": "STRING",
+              "expression": "$@gEnvironment$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "tEmails"
+        }
+      },
+      "has_return": true
+    },
+    "Datetime.subtract": {
+      "package": "Datetime",
+      "command": "subtract",
+      "attributes": [
+        "source",
+        "val",
+        "unit"
+      ],
+      "sample": {
+        "commandName": "subtract",
+        "packageName": "Datetime",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "source",
+            "value": {
+              "type": "DATETIME",
+              "expression": "$System:Date$"
+            }
+          },
+          {
+            "name": "val",
+            "value": {
+              "type": "NUMBER",
+              "number": "4"
+            }
+          },
+          {
+            "name": "unit",
+            "value": {
+              "type": "STRING",
+              "string": "DAYS"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "dateReportDate"
+        }
+      },
+      "has_return": true
+    },
+    "Screen.captureDesktop": {
+      "package": "Screen",
+      "command": "captureDesktop",
+      "attributes": [
+        "filePath",
+        "isOverwriteFile"
+      ],
+      "sample": {
+        "commandName": "captureDesktop",
+        "packageName": "Screen",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "filePath",
+            "value": {
+              "type": "FILE",
+              "expression": "file://$sErrorScreenshot$"
+            }
+          },
+          {
+            "name": "isOverwriteFile",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "HPI-Global-O365Email.GetAccessToken": {
+      "package": "HPI-Global-O365Email",
+      "command": "GetAccessToken",
+      "attributes": [
+        "clientId",
+        "clientSecret",
+        "tenantId",
+        "dbServer",
+        "databaseName",
+        "dbUserName",
+        "dbPassword",
+        "mailboxEmail"
+      ],
+      "sample": {
+        "commandName": "GetAccessToken",
+        "packageName": "HPI-Global-O365Email",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "clientId",
+            "value": {
+              "type": "CREDENTIAL",
+              "credential": {
+                "name": "gOAuthCredential",
+                "lockerName": "gOAuthCredentialLocker",
+                "attributeName": "ClientID"
+              }
+            }
+          },
+          {
+            "name": "clientSecret",
+            "value": {
+              "type": "CREDENTIAL",
+              "credential": {
+                "name": "gOAuthCredential",
+                "lockerName": "gOAuthCredentialLocker",
+                "attributeName": "ClientSecret"
+              }
+            }
+          },
+          {
+            "name": "tenantId",
+            "value": {
+              "type": "CREDENTIAL",
+              "credential": {
+                "name": "gOAuthCredential",
+                "lockerName": "gOAuthCredentialLocker",
+                "attributeName": "TenantID"
+              }
+            }
+          },
+          {
+            "name": "dbServer",
+            "value": {
+              "type": "CREDENTIAL",
+              "credential": {
+                "name": "OAuth_DB_Credential",
+                "lockerName": "gOAuthCredentialLocker",
+                "attributeName": "DBServer"
+              }
+            }
+          },
+          {
+            "name": "databaseName",
+            "value": {
+              "type": "CREDENTIAL",
+              "credential": {
+                "name": "OAuth_DB_Credential",
+                "lockerName": "gOAuthCredentialLocker",
+                "attributeName": "databasename"
+              }
+            }
+          },
+          {
+            "name": "dbUserName",
+            "value": {
+              "type": "CREDENTIAL",
+              "credential": {
+                "name": "OAuth_DB_Credential",
+                "lockerName": "gOAuthCredentialLocker",
+                "attributeName": "username"
+              }
+            }
+          },
+          {
+            "name": "dbPassword",
+            "value": {
+              "type": "CREDENTIAL",
+              "credential": {
+                "name": "OAuth_DB_Credential",
+                "lockerName": "gOAuthCredentialLocker",
+                "attributeName": "Password"
+              }
+            }
+          },
+          {
+            "name": "mailboxEmail",
+            "value": {
+              "type": "STRING",
+              "expression": "$iDictConfig{WW_Legal_HP_PolyIngestion_GMB_Address}$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "sOauthAccessToken"
+        }
+      },
+      "has_return": true
+    },
+    "Datetime.assign": {
+      "package": "Datetime",
+      "command": "assign",
+      "attributes": [
+        "option",
+        "source",
+        "formatType",
+        "customFormat"
+      ],
+      "sample": {
+        "commandName": "assign",
+        "packageName": "Datetime",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "option",
+            "value": {
+              "type": "STRING",
+              "string": "constant"
+            }
+          },
+          {
+            "name": "source",
+            "value": {
+              "type": "STRING",
+              "expression": "$sStartDateTime$"
+            }
+          },
+          {
+            "name": "formatType",
+            "value": {
+              "type": "STRING",
+              "string": "custom"
+            }
+          },
+          {
+            "name": "customFormat",
+            "value": {
+              "type": "STRING",
+              "string": "MM-dd-yyyy HH:mm:ss a"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "dStartDateTime"
+        }
+      },
+      "has_return": true
+    },
+    "HPI-Global-O365Email.ReadEmailWithFilters": {
+      "package": "HPI-Global-O365Email",
+      "command": "ReadEmailWithFilters",
+      "attributes": [
+        "passedAccessToken",
+        "mailboxEmail",
+        "folderName",
+        "isIncludeSubFoldersEnabled",
+        "limitNumber",
+        "isUnreadOnlyEnabled",
+        "isWithAttachmentsOnlyEnabled",
+        "matchingCondition",
+        "fromKeyword",
+        "toKeyword",
+        "bccKeyword",
+        "ccKeyword",
+        "subjectKeyword",
+        "bodyKeyword",
+        "categoryKeyword",
+        "startDateKeyword",
+        "endDateKeyword",
+        "isSortByAscending"
+      ],
+      "sample": {
+        "commandName": "ReadEmailWithFilters",
+        "packageName": "HPI-Global-O365Email",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "passedAccessToken",
+            "value": {
+              "type": "STRING",
+              "expression": "$sOauthAccessToken$"
+            }
+          },
+          {
+            "name": "mailboxEmail",
+            "value": {
+              "type": "STRING",
+              "expression": "$iDictConfig{WW_Legal_HP_PolyIngestion_GMB_Address}$"
+            }
+          },
+          {
+            "name": "folderName",
+            "value": {
+              "type": "STRING",
+              "string": "Inbox"
+            }
+          },
+          {
+            "name": "isIncludeSubFoldersEnabled",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "limitNumber",
+            "value": {
+              "type": "NUMBER",
+              "expression": "$nNumberOfEmailsToRead$"
+            }
+          },
+          {
+            "name": "isUnreadOnlyEnabled",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          },
+          {
+            "name": "isWithAttachmentsOnlyEnabled",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          },
+          {
+            "name": "matchingCondition",
+            "value": {
+              "type": "STRING",
+              "string": "AND"
+            }
+          },
+          {
+            "name": "fromKeyword",
+            "value": {
+              "type": "STRING",
+              "string": ""
+            }
+          },
+          {
+            "name": "toKeyword",
+            "value": {
+              "type": "STRING",
+              "string": ""
+            }
+          },
+          {
+            "name": "bccKeyword",
+            "value": {
+              "type": "STRING",
+              "string": ""
+            }
+          },
+          {
+            "name": "ccKeyword",
+            "value": {
+              "type": "STRING",
+              "string": ""
+            }
+          },
+          {
+            "name": "subjectKeyword",
+            "value": {
+              "type": "STRING",
+              "string": "HPI ERMS Summary"
+            }
+          },
+          {
+            "name": "bodyKeyword",
+            "value": {
+              "type": "STRING",
+              "string": ""
+            }
+          },
+          {
+            "name": "categoryKeyword",
+            "value": {
+              "type": "STRING",
+              "string": ""
+            }
+          },
+          {
+            "name": "startDateKeyword",
+            "value": {
+              "type": "STRING",
+              "string": ""
+            }
+          },
+          {
+            "name": "endDateKeyword",
+            "value": {
+              "type": "STRING",
+              "string": ""
+            }
+          },
+          {
+            "name": "isSortByAscending",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "lEmailIdList"
+        }
+      },
+      "has_return": true
+    },
+    "HPI-Global-O365Email.GetMailObjectByID": {
+      "package": "HPI-Global-O365Email",
+      "command": "GetMailObjectByID",
+      "attributes": [
+        "passedAccessToken",
+        "mailboxEmail",
+        "passedEmailId"
+      ],
+      "sample": {
+        "commandName": "GetMailObjectByID",
+        "packageName": "HPI-Global-O365Email",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "passedAccessToken",
+            "value": {
+              "type": "STRING",
+              "expression": "$sOauthAccessToken$"
+            }
+          },
+          {
+            "name": "mailboxEmail",
+            "value": {
+              "type": "STRING",
+              "expression": "$iDictConfig{WW_Legal_HP_PolyIngestion_GMB_Address}$"
+            }
+          },
+          {
+            "name": "passedEmailId",
+            "value": {
+              "type": "STRING",
+              "expression": "$sMailMessageId$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "dMailMetadata"
+        }
+      },
+      "has_return": true
+    },
+    "HPI-Global-O365Email.MarkAsReadOrUnread": {
+      "package": "HPI-Global-O365Email",
+      "command": "MarkAsReadOrUnread",
+      "attributes": [
+        "passedAccessToken",
+        "mailboxEmail",
+        "selectedEmailId",
+        "isRead"
+      ],
+      "sample": {
+        "commandName": "MarkAsReadOrUnread",
+        "packageName": "HPI-Global-O365Email",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "passedAccessToken",
+            "value": {
+              "type": "STRING",
+              "expression": "$sOauthAccessToken$"
+            }
+          },
+          {
+            "name": "mailboxEmail",
+            "value": {
+              "type": "STRING",
+              "expression": "$iDictConfig{WW_Legal_HP_PolyIngestion_GMB_Address}$"
+            }
+          },
+          {
+            "name": "selectedEmailId",
+            "value": {
+              "type": "STRING",
+              "expression": "$sMailMessageId$"
+            }
+          },
+          {
+            "name": "isRead",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Framework.getUniqueId": {
+      "package": "Framework",
+      "command": "getUniqueId",
+      "attributes": [],
+      "sample": {
+        "commandName": "getUniqueId",
+        "packageName": "Framework",
+        "disabled": false,
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "sUniqueId"
+        }
+      },
+      "has_return": true
+    },
+    "HPI-Global-O365Email.DownloadAllAttachments": {
+      "package": "HPI-Global-O365Email",
+      "command": "DownloadAllAttachments",
+      "attributes": [
+        "passedAccessToken",
+        "mailboxEmail",
+        "selectedEmailId",
+        "filePath",
+        "preferredFileName",
+        "fileExtension"
+      ],
+      "sample": {
+        "commandName": "DownloadAllAttachments",
+        "packageName": "HPI-Global-O365Email",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "passedAccessToken",
+            "value": {
+              "type": "STRING",
+              "expression": "$sOauthAccessToken$"
+            }
+          },
+          {
+            "name": "mailboxEmail",
+            "value": {
+              "type": "STRING",
+              "expression": "$iDictConfig{WW_Legal_HP_PolyIngestion_GMB_Address}$"
+            }
+          },
+          {
+            "name": "selectedEmailId",
+            "value": {
+              "type": "STRING",
+              "expression": "$sMailMessageId$"
+            }
+          },
+          {
+            "name": "filePath",
+            "value": {
+              "type": "STRING",
+              "expression": "$iDictConfig{WW_Legal_HP_PolyIngestion_SaveAttchment}$/Attachments/$sUniqueId$"
+            }
+          },
+          {
+            "name": "preferredFileName",
+            "value": {
+              "type": "STRING",
+              "string": ""
+            }
+          },
+          {
+            "name": "fileExtension",
+            "value": {
+              "type": "STRING",
+              "string": "xlsx"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Excel_MS.InsertDeleteRowColumn": {
+      "package": "Excel_MS",
+      "command": "InsertDeleteRowColumn",
+      "attributes": [
+        "rowOperationsRequested",
+        "insertRowSelected",
+        "deleteRowNumbers",
+        "session"
+      ],
+      "sample": {
+        "commandName": "InsertDeleteRowColumn",
+        "packageName": "Excel_MS",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "rowOperationsRequested",
+            "value": {
+              "type": "STRING",
+              "string": "true"
+            }
+          },
+          {
+            "name": "insertRowSelected",
+            "value": {
+              "type": "STRING",
+              "string": "false"
+            }
+          },
+          {
+            "name": "deleteRowNumbers",
+            "value": {
+              "type": "STRING",
+              "string": "1"
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "sessionName": {
+                "type": "STRING",
+                "string": "ExcelSession"
+              }
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Datetime.differenceBetweenDates": {
+      "package": "Datetime",
+      "command": "differenceBetweenDates",
+      "attributes": [
+        "source",
+        "target",
+        "unit"
+      ],
+      "sample": {
+        "commandName": "differenceBetweenDates",
+        "packageName": "Datetime",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "source",
+            "value": {
+              "type": "DATETIME",
+              "expression": "$dStartDateTime$"
+            }
+          },
+          {
+            "name": "target",
+            "value": {
+              "type": "DATETIME",
+              "expression": "$dEndDateTime$"
+            }
+          },
+          {
+            "name": "unit",
+            "value": {
+              "type": "STRING",
+              "string": "MINUTES"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "nTimeDiffInMinutes"
+        }
+      },
+      "has_return": true
+    },
+    "String.beforeAfter": {
+      "package": "String",
+      "command": "beforeAfter",
+      "attributes": [
+        "sourceString",
+        "getCharacters",
+        "beforeStringInBeforeAfter",
+        "beforeOccurrenceInBeforeAfter",
+        "beforeAfterCondition",
+        "afterStringInBeforeAfter",
+        "afterOccurrenceInBeforeAfter",
+        "ifNoMatchFound",
+        "noOfCharsToGet",
+        "isCaseSensitive",
+        "trimSpaces",
+        "removeEnter"
+      ],
+      "sample": {
+        "commandName": "beforeAfter",
+        "packageName": "String",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceString",
+            "value": {
+              "type": "STRING",
+              "expression": "$sAttachmentsKeyValue$"
+            }
+          },
+          {
+            "name": "getCharacters",
+            "value": {
+              "type": "STRING",
+              "string": "BEFOREAFTER"
+            }
+          },
+          {
+            "name": "beforeStringInBeforeAfter",
+            "value": {
+              "type": "STRING",
+              "string": "Attachment - Name:"
+            }
+          },
+          {
+            "name": "beforeOccurrenceInBeforeAfter",
+            "value": {
+              "type": "NUMBER",
+              "number": "1"
+            }
+          },
+          {
+            "name": "beforeAfterCondition",
+            "value": {
+              "type": "STRING",
+              "string": "AND"
+            }
+          },
+          {
+            "name": "afterStringInBeforeAfter",
+            "value": {
+              "type": "STRING",
+              "string": ", ID:"
+            }
+          },
+          {
+            "name": "afterOccurrenceInBeforeAfter",
+            "value": {
+              "type": "NUMBER",
+              "number": "1"
+            }
+          },
+          {
+            "name": "ifNoMatchFound",
+            "value": {
+              "type": "STRING",
+              "string": "EMPTY"
+            }
+          },
+          {
+            "name": "noOfCharsToGet",
+            "value": {
+              "type": "STRING",
+              "string": "ALL"
+            }
+          },
+          {
+            "name": "isCaseSensitive",
+            "value": {
+              "type": "STRING",
+              "string": "true"
+            }
+          },
+          {
+            "name": "trimSpaces",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          },
+          {
+            "name": "removeEnter",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "sAttachmentName"
+        }
+      },
+      "has_return": true
+    },
+    "Framework.getFiles": {
+      "package": "Framework",
+      "command": "getFiles",
+      "attributes": [
+        "folderPath"
+      ],
+      "sample": {
+        "commandName": "getFiles",
+        "packageName": "Framework",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "folderPath",
+            "value": {
+              "type": "STRING",
+              "expression": "$sLocalFolder$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "lFiles"
+        }
+      },
+      "has_return": true
+    },
+    "Folder.copyFolder": {
+      "package": "Folder",
+      "command": "copyFolder",
+      "attributes": [
+        "sourceFolderPath",
+        "destinationFolderPath",
+        "isOverwrite",
+        "isSize",
+        "isDate"
+      ],
+      "sample": {
+        "commandName": "copyFolder",
+        "packageName": "Folder",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceFolderPath",
+            "value": {
+              "type": "STRING",
+              "expression": "$sLocalFolder$"
+            }
+          },
+          {
+            "name": "destinationFolderPath",
+            "value": {
+              "type": "STRING",
+              "expression": "$sRemotePath$"
+            }
+          },
+          {
+            "name": "isOverwrite",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          },
+          {
+            "name": "isSize",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "isDate",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "File.createFile": {
+      "package": "File",
+      "command": "createFile",
+      "attributes": [
+        "filePath",
+        "isOverwrite"
+      ],
+      "sample": {
+        "commandName": "createFile",
+        "packageName": "File",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "filePath",
+            "value": {
+              "type": "FILE",
+              "expression": "file://$sDbArchivalFilenamewithPath$"
+            }
+          },
+          {
+            "name": "isOverwrite",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": true
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Delay.delay": {
+      "package": "Delay",
+      "command": "delay",
+      "attributes": [
+        "delayType",
+        "delayTime",
+        "timeUnit"
+      ],
+      "sample": {
+        "commandName": "delay",
+        "packageName": "Delay",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "delayType",
+            "value": {
+              "type": "STRING",
+              "string": "REGULAR"
+            }
+          },
+          {
+            "name": "delayTime",
+            "value": {
+              "type": "NUMBER",
+              "expression": "$nDelay$"
+            }
+          },
+          {
+            "name": "timeUnit",
+            "value": {
+              "type": "STRING",
+              "string": "SECONDS"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Window.closeWindow": {
+      "package": "Window",
+      "command": "closeWindow",
+      "attributes": [
+        "window"
+      ],
+      "sample": {
+        "commandName": "closeWindow",
+        "packageName": "Window",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "window",
+            "value": {
+              "type": "WINDOW",
+              "expression": "$wAppWindow$"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Excel_MS.CreateSpreadsheet": {
+      "package": "Excel_MS",
+      "command": "CreateSpreadsheet",
+      "attributes": [
+        "filePath",
+        "sheetName"
+      ],
+      "sample": {
+        "commandName": "CreateSpreadsheet",
+        "packageName": "Excel_MS",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "filePath",
+            "value": {
+              "type": "FILE",
+              "expression": "file://$sBaseFolderPath$/Reports/GTKDataProcessingReport_$sCurrentDate$.xlsx"
+            }
+          },
+          {
+            "name": "sheetName",
+            "value": {
+              "type": "STRING",
+              "string": "Data"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "sExcelSession"
+        }
+      },
+      "has_return": true
+    },
+    "Excel_MS.writeDataTableToWorksheet": {
+      "package": "Excel_MS",
+      "command": "writeDataTableToWorksheet",
+      "attributes": [
+        "tableObj",
+        "sheetSelection",
+        "firstCellAddress",
+        "isRetainCellFormat",
+        "session"
+      ],
+      "sample": {
+        "commandName": "writeDataTableToWorksheet",
+        "packageName": "Excel_MS",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "tableObj",
+            "value": {
+              "type": "VARIABLE",
+              "variableName": "tTableData"
+            }
+          },
+          {
+            "name": "sheetSelection",
+            "value": {
+              "type": "STRING",
+              "string": "ActiveWorksheet"
+            }
+          },
+          {
+            "name": "firstCellAddress",
+            "value": {
+              "type": "STRING",
+              "string": "A1"
+            }
+          },
+          {
+            "name": "isRetainCellFormat",
+            "value": {
+              "type": "BOOLEAN",
+              "boolean": false
+            }
+          },
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "expression": "$sExcelSession$"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "Excel_MS.SaveSpreadSheet": {
+      "package": "Excel_MS",
+      "command": "SaveSpreadSheet",
+      "attributes": [
+        "session"
+      ],
+      "sample": {
+        "commandName": "SaveSpreadSheet",
+        "packageName": "Excel_MS",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "session",
+            "value": {
+              "type": "SESSION",
+              "expression": "$sExcelSession$"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "DataTable.clearContent": {
+      "package": "DataTable",
+      "command": "clearContent",
+      "attributes": [
+        "table"
+      ],
+      "sample": {
+        "commandName": "clearContent",
+        "packageName": "DataTable",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "table",
+            "value": {
+              "type": "VARIABLE",
+              "variableName": "tTableData"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "DataTable.removeDuplicateRows": {
+      "package": "DataTable",
+      "command": "removeDuplicateRows",
+      "attributes": [
+        "table"
+      ],
+      "sample": {
+        "commandName": "removeDuplicateRows",
+        "packageName": "DataTable",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "table",
+            "value": {
+              "type": "VARIABLE",
+              "variableName": "tSpmEmailData"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "String.length": {
+      "package": "String",
+      "command": "length",
+      "attributes": [
+        "sourceString"
+      ],
+      "sample": {
+        "commandName": "length",
+        "packageName": "String",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceString",
+            "value": {
+              "type": "STRING",
+              "expression": "$sTempVariable$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "nTempNumber"
+        }
+      },
+      "has_return": true
+    },
+    "List.joinList": {
+      "package": "List",
+      "command": "joinList",
+      "attributes": [
+        "sourceList",
+        "delimiter"
+      ],
+      "sample": {
+        "commandName": "joinList",
+        "packageName": "List",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceList",
+            "value": {
+              "type": "VARIABLE",
+              "variableName": "lSpmEmailList"
+            }
+          },
+          {
+            "name": "delimiter",
+            "value": {
+              "type": "STRING",
+              "string": ";"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "sTempVariable"
+        }
+      },
+      "has_return": true
+    },
+    "List.clear": {
+      "package": "List",
+      "command": "clear",
+      "attributes": [
+        "sourceList"
+      ],
+      "sample": {
+        "commandName": "clear",
+        "packageName": "List",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "sourceList",
+            "value": {
+              "type": "VARIABLE",
+              "variableName": "lCommodityList"
+            }
+          }
+        ]
+      },
+      "has_return": false
+    },
+    "HPI-Global-Excel.ReadRange": {
+      "package": "HPI-Global-Excel",
+      "command": "ReadRange",
+      "attributes": [
+        "filePath",
+        "sheetName",
+        "rangeStr"
+      ],
+      "sample": {
+        "commandName": "ReadRange",
+        "packageName": "HPI-Global-Excel",
+        "disabled": false,
+        "attributes": [
+          {
+            "name": "filePath",
+            "value": {
+              "type": "FILE",
+              "expression": "file://$sBaseFolder$/SummaryReport/$dFilesInFolder{name}$.$dFilesInFolder{extension}$"
+            }
+          },
+          {
+            "name": "sheetName",
+            "value": {
+              "type": "STRING",
+              "string": "Info"
+            }
+          },
+          {
+            "name": "rangeStr",
+            "value": {
+              "type": "STRING",
+              "expression": "A2:A$nNumberofRows.Number:toString$"
+            }
+          }
+        ],
+        "returnTo": {
+          "type": "VARIABLE",
+          "variableName": "tTempData"
+        }
+      },
+      "has_return": true
+    }
+  },
+  "patterns": {
+    "common_steps": [
+      "Get External ID from Sharepoint",
+      "Download File from Sharepoint",
+      "Get Metadata from Sharepoint",
+      "Create Zip Files",
+      "Get Zip File Names",
+      "Update table with zip file name",
+      "Upload to S3",
+      "Creating DB Connection String",
+      "Authenticating Sharepoint sites or teams",
+      "Checking Master pricing template available in Sharepoint.",
+      "Creating archive folders in Sharepoint",
+      "Creating processed folders in Sharepoint",
+      "Uploading validated file to sharepoint.",
+      "Send Notification with validation status",
+      "Initialize",
+      "Delete",
+      "Get data table variables",
+      "Incorrect email type - exit bot",
+      "Send mail",
+      "INITIAL ASSIGNMENTS",
+      "AA BOT RUNNING WINDOW",
+      "Stop Hours",
+      "IMPLIMENTATION",
+      "CLEANUP & FINALIZE",
+      "Validate",
+      "Execute",
+      "EXECUTION",
+      "Initialize variables",
+      "Common sheet",
+      "Defaults sheet",
+      "Refresh excel",
+      "Folders sheet",
+      "Applications sheet",
+      "Store in config dictionary",
+      "CREATE FOLDERS AND COPY TO LOCAL",
+      "Initilalize",
+      "Create folder",
+      "Initialize Variables",
+      "Emails sheet",
+      "ProcessConfig sheet",
+      "Initialize (Read Main Config)",
+      "Task call - Kill Applications",
+      "Task call - Delete older files (file pruning/purging)",
+      "Task call - Archive folders",
+      "Task call - Clear Local Folders",
+      "Task call - Create Folder Structure",
+      "Task call - Download Files",
+      "Initialize Log",
+      "Task call - Read User Config",
+      "Task call - Send Email Notification: Start",
+      "Task call - Main Task",
+      "Task call - Upload Files",
+      "Release Log",
+      "Email parameter assignment",
+      "Task call - Send Email Notification: End",
+      "Get Configuration",
+      "Delete local folders",
+      "Check In_BaseFolderPath exists",
+      "Create Sub Folders",
+      "Create Exception folder in Sharepoint",
+      "Create Month folder",
+      "Building the path",
+      "Take screenshot",
+      "Archive folders",
+      "COPY FILES TO LOCAL",
+      "Copy files",
+      "COPY FILES TO SHARED LOCATION (FROM LOCAL)",
+      "Close applicatiions using window title",
+      "Connecting to DB and executing select statement for report",
+      "Create Excel file from datatable.",
+      "Create Shipment data report",
+      "Upload to sharepoint",
+      "Copy config file to local fodler",
+      "Create folder structure",
+      "Connect to Sharepoint site",
+      "Download pricing file",
+      "Connect to sharepoint",
+      "Getting all master files from pricing templates folder",
+      "Download all master files to base folder",
+      "Read All excel files"
+    ],
+    "standard_variables": [
+      {
+        "name": "sErrorMessage",
+        "type": "STRING",
+        "input": false,
+        "output": true
+      },
+      {
+        "name": "nErrorLineNumber",
+        "type": "NUMBER",
+        "input": false,
+        "output": true
+      },
+      {
+        "name": "sExeName",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "lFileList",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lListFileItem",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dFilesDownload",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSpSiteName",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "iBaseFolderPath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dHpcmMappingConfig",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "oContainerName",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lDownloadedFileList",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lFailedToDownloadFileList",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sDownloadException",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSpSession",
+        "type": "SESSION",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nTempVariable",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lFileSplitOutput",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lDownloadedFilesUniqueIdList",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nSpFileSize",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dSpMetaData",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSpMetaDataJson",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dErroredFiles",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "iHpcmContainerNumber",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "iBusiness",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "iRegion",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "iCountry",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "iRecordType",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "iSpFolderPath",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "iTotalFileCount",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sTmpFileName",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSqlSession",
+        "type": "SESSION",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sTempFilePath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "tTempTblData",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nTempResultTableSize",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "oZipFileData",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sExternalId",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dtFileDownloadData",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "recTableData",
+        "type": "RECORD",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "bBulkInserintoDb",
+        "type": "BOOLEAN",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dZipFileKeyName",
+        "type": "ANY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sTempStringVariable",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dZipValue",
+        "type": "ANY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lZipFileNames",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "oDtExceptionFiles",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "rExceptionFiles",
+        "type": "RECORD",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "oUploadStatus",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sDbConnectionString",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sDbUserName",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sDdPassword",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sDbQuery",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSpSiteUrl",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "iTotalFileSizeThresholdinMb",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "iLocalScriptsFolderPath",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "iDictConfig",
+        "type": "DICTIONARY",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "sEmailBody",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sTempDate",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sFileExtension",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dtExeptionReport",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nExceptionReportRowCount",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sManagePath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sCleanedForSqlFileName",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSharepointFolder",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "sCommodityName",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "dSupplierDetails",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": true
+      },
+      {
+        "name": "sSqlDbSession",
+        "type": "SESSION",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "tSupplierDetails",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "rTableRow",
+        "type": "RECORD",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSupplierName",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSupplierId",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sCommodity",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sFrequency",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sHpcmContainerMappingFile",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "tExcelWorksheetData",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "rTableRowRecord",
+        "type": "RECORD",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nNumberOfRowsinExcel",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dictConfig",
+        "type": "DICTIONARY",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "sManagedPath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sHpcmMappingFolder",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sErrorMessage1",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nErrorLineNumber1",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nRowIndex",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "tEmptyNewFolder",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSharePointFolder",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sColumnName",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sEmptyFolderFilePath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "iDataTobeDeleted",
+        "type": "TABLE",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "toBeDeletedtableRow",
+        "type": "RECORD",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "spBaseFolderName",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sFileName",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSharepointBotProcessedDate",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "tRecordCreatedOn",
+        "type": "DATETIME",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sessSharepoint",
+        "type": "SESSION",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "sesSqlSession",
+        "type": "SESSION",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "isSuccess",
+        "type": "BOOLEAN",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nAttempts",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nMaxRetriestoDelete",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "bFileDeleted",
+        "type": "BOOLEAN",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sTempFileName",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sRelativeFolder",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSharepointSession",
+        "type": "SESSION",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sBaseFolderPath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dSpFileProperties",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSupplierFileName",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "sExcelSession",
+        "type": "SESSION",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "aFrequency",
+        "type": "ANY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sPricingTemplateMaster",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lSpFileData",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sTemplateLastUpdated",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dFileDataItem",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sFileSubmissionDate",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nNewShipmentFileId",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dDictOutputResult",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sValidationStatus",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sValidationRemarks",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sValidationLogs",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "pDictLocalFolders",
+        "type": "DICTIONARY",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "sLocalScriptsFolderPath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sDllSession",
+        "type": "SESSION",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSharepointManagedPath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sConfigFolder",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sCustomDllPath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSharepointCommodityFolder",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSpArchiveFolderPath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sCurrentDateTime",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sFileNameWithoutExtension",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSupplierFileRootFolderinSp",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lTempList",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sTempVariable",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sDbPassword",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sValidationStatusEmailNotification",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSpFolderName",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSpProcessedFolderPath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSpmEmailId",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sTempSupplierName",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sTempFileExtension",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sMonthsBackToCheck",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "tFolders",
+        "type": "TABLE",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "rFolder",
+        "type": "RECORD",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sRemoteFolderPath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sDeleteOlderThanDays",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nThreshold",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dConfig",
+        "type": "DICTIONARY",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "tEmails",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sCommonEmailConfig",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sEmailType",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "sEmailMessage",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "rEmail",
+        "type": "RECORD",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sEmailFrom",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sEmailTo",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sEmailCc",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sEmailSubject",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sBotExecutionTime",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sAttachmentPath",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "sEmailClient",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sEmailFormat",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sStyle",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "cEmailUsername",
+        "type": "CREDENTIAL",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "cEmailPassword",
+        "type": "CREDENTIAL",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lEmailBodyLines",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sLine",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sTaskName",
+        "type": "STRING",
+        "input": false,
+        "output": true
+      },
+      {
+        "name": "pDictProcessConfig",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "pStrUser",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sBotStatus",
+        "type": "STRING",
+        "input": false,
+        "output": true
+      },
+      {
+        "name": "sBotComments",
+        "type": "STRING",
+        "input": false,
+        "output": true
+      },
+      {
+        "name": "sErrorType",
+        "type": "STRING",
+        "input": false,
+        "output": true
+      },
+      {
+        "name": "pStrCorrelationId",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "pWinAaRunner",
+        "type": "WINDOW",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "pDictTaskOutput",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lStopHours",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "pNumListItem",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "rWorkitem",
+        "type": "RECORD",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "iContainerId",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "iMaxFilesPerZip",
+        "type": "NUMBER",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "iMaxZipFileSizeInBytes",
+        "type": "NUMBER",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "iMetadataJson",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "dToDelete",
+        "type": "TABLE",
+        "input": false,
+        "output": true
+      },
+      {
+        "name": "fConfigFile",
+        "type": "FILE",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "sMasterTaskName",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "dLocalFolders",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": true
+      },
+      {
+        "name": "dProcessConfig",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": true
+      },
+      {
+        "name": "sErrorScreenshot",
+        "type": "STRING",
+        "input": false,
+        "output": true
+      },
+      {
+        "name": "sMessage",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "sFileNamePlaceHolder",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "dTaskOutput",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "bCaptureScreenshot",
+        "type": "BOOLEAN",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "bSendEmail",
+        "type": "BOOLEAN",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "tDefaults",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSegment",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sGroup",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sDepartment",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sProcess",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sCommonEmailConfiguration",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sRowKey",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sUser",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sToday",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sDocumentsPath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "tApplications",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dDefaultEmails",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "rDefault",
+        "type": "RECORD",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sTemp",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSharedRemoteFolderRootPath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sLocalUserConfigPath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sLocalValue",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sRemoteValue",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dRemoteFolders",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "tStopHours",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "rStopHour",
+        "type": "RECORD",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nStopHour",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sLocalFolderPath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sRowValue",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "tProcessConfigTable",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "rRow",
+        "type": "RECORD",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sRowEnvValue",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "iSpSiteUrl",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "iSpFileIdList",
+        "type": "LIST",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "sSpClientId",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSpClientSecret",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSpMetaData",
+        "type": "STRING",
+        "input": false,
+        "output": true
+      },
+      {
+        "name": "sRelativePath",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "iCsvFilePath",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "oExceptionData",
+        "type": "STRING",
+        "input": false,
+        "output": true
+      },
+      {
+        "name": "dStopHours",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "pNumErrorLineNumber",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "pStrTaskName",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "pStrErrorMessage",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "pStrEmailType",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "pStrEmailMessage",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "pStrMasterTaskName",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "pDictConfig",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "pFileConfigFile",
+        "type": "FILE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "pTableApplications",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "pTableFolders",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "pDictDefaultEmails",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "pBoolSendDefaultEmail",
+        "type": "BOOLEAN",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "pBoolShowErrorOnControlRoom",
+        "type": "BOOLEAN",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "workItem",
+        "type": "RECORD",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "workItemResult",
+        "type": "STRING",
+        "input": false,
+        "output": true
+      },
+      {
+        "name": "sHpcmContainerNumber",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sBusness",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sRegion",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sCountry",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sRecordType",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSpFolderPath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSaveAttachmentPath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sDbArchiveFolder",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sEmailAttachmentDownloadFolder",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "iZipFile",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "tZipFilePath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "outUploadStatus",
+        "type": "STRING",
+        "input": false,
+        "output": true
+      },
+      {
+        "name": "bSuccess",
+        "type": "BOOLEAN",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dtSupplierMappings",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "recSupplierMappingTableRow",
+        "type": "RECORD",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "iZipFiles",
+        "type": "DICTIONARY",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "oZipFiles",
+        "type": "LIST",
+        "input": false,
+        "output": true
+      },
+      {
+        "name": "zipFileName",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lTempListVariable",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "iUniqueId",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "oExternalId",
+        "type": "STRING",
+        "input": false,
+        "output": true
+      },
+      {
+        "name": "oFileExtension",
+        "type": "STRING",
+        "input": false,
+        "output": true
+      },
+      {
+        "name": "sFolderPath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nTempNumber",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sTempString",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sContainerName",
+        "type": "STRING",
+        "input": false,
+        "output": true
+      },
+      {
+        "name": "dHpRmMappingConfig",
+        "type": "DICTIONARY",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "sCurrentFolder",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lstExceptionFolder",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "currentMonth",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lSpMonthFolders",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "iSqlDbSession",
+        "type": "SESSION",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "sReportDate",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dateReportDate",
+        "type": "DATETIME",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sStatusReportFileName",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sHtmlTableString",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sStatusReportDbQuery",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dtStatusReportData",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sRetMessage",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sDateTime",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sPlaceHolder",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "sOauthAccessToken",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dHpcmSummaryReport",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "rHpcmSummaryReportRecord",
+        "type": "RECORD",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sZipFileName",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nMailCount",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lEmailIdList",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sMailMessageId",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dMailMetadata",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sMailReceivedDate",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sUniqueId",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sAttachmentName",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "tDate",
+        "type": "DATETIME",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sConvertedDate",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "tTableData",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSpManagePath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sStartDateTime",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dStartDateTime",
+        "type": "DATETIME",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sEndDateTime",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dEndDateTime",
+        "type": "DATETIME",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nTimeDiffInMinutes",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nNumberOfEmailsToRead",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sampleString",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "iMailMetadata",
+        "type": "DICTIONARY",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "sAttachmentsKeyValue",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sRemotePath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sKey",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sAdditionalPath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lSourcePaths",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sNow",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSourceKey",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "bFilesExist",
+        "type": "BOOLEAN",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sLocalFolder",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lFiles",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "iBusness",
+        "type": "STRING",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "iboolDeletedfromSharepoint",
+        "type": "BOOLEAN",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "sSelectDbQuerySpDeleted",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSelectDbQuerySpNotDeleted",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSelectQuery",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dtSharepointDeletedData",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sDbArchivalFilenamewithPath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sDeleteDbQuery",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sDeleteDbQuerySpDeleted",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sDeleteDbQuerySpNotDeleted",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dFile",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSourceFile",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sDestinationFile",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "rApplication",
+        "type": "RECORD",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "wAppWindow",
+        "type": "WINDOW",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nWindowLoopCounter",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nDelay",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nRetryAttempt",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sCurrentDate",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSpUploadFilePath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sReportPathInSharepoint",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "tFilteredDataRows",
+        "type": "TABLE",
+        "input": true,
+        "output": false
+      },
+      {
+        "name": "rFilteredRowsRecord",
+        "type": "RECORD",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sRowEmailId",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lTempEmailList",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lTempVariableListItem",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "rTempDataRecord",
+        "type": "RECORD",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "tSpmEmailData",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lSpmDataTableRow",
+        "type": "RECORD",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lSpmEmailList",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dOutput",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSpRootPath",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sDataFolder",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sBaseFolder",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lMasterFileList",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dListItem",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dTempVariable",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "dFilesInFolder",
+        "type": "DICTIONARY",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "tInfoWorksheetData",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "tTempData",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "nNumberofRows",
+        "type": "NUMBER",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "rTempTableDataRow",
+        "type": "RECORD",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sTempSpmEmailId",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "lCommodityList",
+        "type": "LIST",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sTempCommodities",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "tSqlTableOutput",
+        "type": "TABLE",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sTempCurrentDate",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sEmailBodyTemplate",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      },
+      {
+        "name": "sSelectReportQuery",
+        "type": "STRING",
+        "input": false,
+        "output": false
+      }
+    ]
+  }
+}

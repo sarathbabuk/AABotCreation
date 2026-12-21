@@ -1,0 +1,590 @@
+{
+  "manifest_files": 71,
+  "manifest_packages": 88,
+  "parsed_bots": 57,
+  "recursive_nodes": 2623,
+  "variables": 819,
+  "actions": [
+    {
+      "package": "Logger",
+      "action": "log",
+      "count": 349
+    },
+    {
+      "package": "Comment",
+      "action": "Comment",
+      "count": 306
+    },
+    {
+      "package": "If",
+      "action": "if",
+      "count": 247
+    },
+    {
+      "package": "Step",
+      "action": "step",
+      "count": 226
+    },
+    {
+      "package": "String",
+      "action": "assign",
+      "count": 207
+    },
+    {
+      "package": "TaskBot",
+      "action": "runTask",
+      "count": 151
+    },
+    {
+      "package": "ErrorHandler",
+      "action": "throw",
+      "count": 121
+    },
+    {
+      "package": "Dictionary",
+      "action": "get",
+      "count": 93
+    },
+    {
+      "package": "ErrorHandler",
+      "action": "try",
+      "count": 79
+    },
+    {
+      "package": "ErrorHandler",
+      "action": "catch",
+      "count": 79
+    },
+    {
+      "package": "String",
+      "action": "replace",
+      "count": 75
+    },
+    {
+      "package": "Dictionary",
+      "action": "put",
+      "count": 54
+    },
+    {
+      "package": "If",
+      "action": "else",
+      "count": 47
+    },
+    {
+      "package": "Loop",
+      "action": "loop.commands.start",
+      "count": 40
+    },
+    {
+      "package": "Email",
+      "action": "sendMail",
+      "count": 31
+    },
+    {
+      "package": "MessageBox",
+      "action": "messageBox",
+      "count": 29
+    },
+    {
+      "package": "If",
+      "action": "elseIf",
+      "count": 24
+    },
+    {
+      "package": "Datetime",
+      "action": "toString",
+      "count": 22
+    },
+    {
+      "package": "Folder",
+      "action": "createFolder",
+      "count": 19
+    },
+    {
+      "package": "Record",
+      "action": "updateColumn",
+      "count": 16
+    },
+    {
+      "package": "String",
+      "action": "trim",
+      "count": 15
+    },
+    {
+      "package": "SharePoint",
+      "action": "Authentication",
+      "count": 14
+    },
+    {
+      "package": "Number",
+      "action": "assignToNumber",
+      "count": 14
+    },
+    {
+      "package": "Framework",
+      "action": "getCredential",
+      "count": 12
+    },
+    {
+      "package": "DLL",
+      "action": "RunCSharpDLL_V1",
+      "count": 12
+    },
+    {
+      "package": "List",
+      "action": "listSize",
+      "count": 11
+    },
+    {
+      "package": "Boolean",
+      "action": "assign",
+      "count": 11
+    },
+    {
+      "package": "Excel_MS",
+      "action": "CloseSpreadsheet",
+      "count": 10
+    },
+    {
+      "package": "List",
+      "action": "addItem",
+      "count": 10
+    },
+    {
+      "package": "File",
+      "action": "assign",
+      "count": 10
+    },
+    {
+      "package": "File",
+      "action": "copyFiles",
+      "count": 10
+    },
+    {
+      "package": "Database",
+      "action": "exportToDataTable",
+      "count": 9
+    },
+    {
+      "package": "DLL",
+      "action": "Open",
+      "count": 9
+    },
+    {
+      "package": "DLL",
+      "action": "Close",
+      "count": 9
+    },
+    {
+      "package": "SharePoint",
+      "action": "UploadFile",
+      "count": 8
+    },
+    {
+      "package": "Excel_MS",
+      "action": "OpenSpreadsheet",
+      "count": 8
+    },
+    {
+      "package": "TaskBot",
+      "action": "stopTask",
+      "count": 8
+    },
+    {
+      "package": "Window",
+      "action": "SetTitle",
+      "count": 8
+    },
+    {
+      "package": "Excel",
+      "action": "OpenSpreadsheet",
+      "count": 8
+    },
+    {
+      "package": "Excel",
+      "action": "CloseSpreadsheet",
+      "count": 8
+    },
+    {
+      "package": "Database",
+      "action": "connect",
+      "count": 7
+    },
+    {
+      "package": "Database",
+      "action": "insertUpdateDelete",
+      "count": 7
+    },
+    {
+      "package": "Window",
+      "action": "minimizeWindow",
+      "count": 7
+    },
+    {
+      "package": "Logger",
+      "action": "start",
+      "count": 7
+    },
+    {
+      "package": "ErrorHandler",
+      "action": "finally",
+      "count": 7
+    },
+    {
+      "package": "Logger",
+      "action": "end",
+      "count": 7
+    },
+    {
+      "package": "Database",
+      "action": "disconnect",
+      "count": 6
+    },
+    {
+      "package": "DataTable",
+      "action": "getNumberOfRows",
+      "count": 6
+    },
+    {
+      "package": "SharePoint",
+      "action": "DownloadFile",
+      "count": 6
+    },
+    {
+      "package": "SharePoint",
+      "action": "ListFolders",
+      "count": 6
+    },
+    {
+      "package": "SharePoint",
+      "action": "CreateFolder",
+      "count": 6
+    },
+    {
+      "package": "Loop",
+      "action": "loop.commands.break",
+      "count": 6
+    },
+    {
+      "package": "Excel",
+      "action": "GetSingleCell",
+      "count": 6
+    },
+    {
+      "package": "Excel",
+      "action": "GetMultipleCells",
+      "count": 6
+    },
+    {
+      "package": "Folder",
+      "action": "deleteFolder",
+      "count": 6
+    },
+    {
+      "package": "SharePoint",
+      "action": "ListFiles",
+      "count": 5
+    },
+    {
+      "package": "Datetime",
+      "action": "assign",
+      "count": 5
+    },
+    {
+      "package": "File",
+      "action": "deleteFiles",
+      "count": 4
+    },
+    {
+      "package": "String",
+      "action": "split",
+      "count": 4
+    },
+    {
+      "package": "DataTable",
+      "action": "insertRow",
+      "count": 4
+    },
+    {
+      "package": "DataTable",
+      "action": "writeToFile",
+      "count": 4
+    },
+    {
+      "package": "Excel_MS",
+      "action": "getWorksheetAsDataTable",
+      "count": 4
+    },
+    {
+      "package": "Excel_MS",
+      "action": "CreateSpreadsheet",
+      "count": 3
+    },
+    {
+      "package": "Excel_MS",
+      "action": "writeDataTableToWorksheet",
+      "count": 3
+    },
+    {
+      "package": "Excel_MS",
+      "action": "SaveSpreadSheet",
+      "count": 3
+    },
+    {
+      "package": "Excel_MS",
+      "action": "removeBlankRows",
+      "count": 3
+    },
+    {
+      "package": "HPI-Global-Reusable-Components",
+      "action": "PowershellCommand",
+      "count": 3
+    },
+    {
+      "package": "SharePoint",
+      "action": "DeleteFile",
+      "count": 3
+    },
+    {
+      "package": "Excel",
+      "action": "SetCell",
+      "count": 3
+    },
+    {
+      "package": "HPI-Global-O365Email",
+      "action": "GetAccessToken",
+      "count": 3
+    },
+    {
+      "package": "Delay",
+      "action": "delay",
+      "count": 3
+    },
+    {
+      "package": "HPI-Global-Datatable",
+      "action": "UpdateRowItemInDatatable",
+      "count": 2
+    },
+    {
+      "package": "List",
+      "action": "get",
+      "count": 2
+    },
+    {
+      "package": "Excel",
+      "action": "SaveSpreadSheet",
+      "count": 2
+    },
+    {
+      "package": "DataTable",
+      "action": "removeDuplicateRows",
+      "count": 2
+    },
+    {
+      "package": "List",
+      "action": "joinList",
+      "count": 2
+    },
+    {
+      "package": "Excel_MS",
+      "action": "InsertDeleteRowColumn",
+      "count": 2
+    },
+    {
+      "package": "Application",
+      "action": "runApp",
+      "count": 1
+    },
+    {
+      "package": "DataTable",
+      "action": "clearContent",
+      "count": 1
+    },
+    {
+      "package": "File",
+      "action": "renameFiles",
+      "count": 1
+    },
+    {
+      "package": "DataTable",
+      "action": "deleteRow",
+      "count": 1
+    },
+    {
+      "package": "HP.DPA.Database.Activity",
+      "action": "BulkUpload",
+      "count": 1
+    },
+    {
+      "package": "CsvTxt",
+      "action": "OpenCSVTXT",
+      "count": 1
+    },
+    {
+      "package": "CsvTxt",
+      "action": "ReadFromCsvTxt",
+      "count": 1
+    },
+    {
+      "package": "CsvTxt",
+      "action": "CloseCsvTxt",
+      "count": 1
+    },
+    {
+      "package": "DataTable",
+      "action": "insertColumn",
+      "count": 1
+    },
+    {
+      "package": "WLM",
+      "action": "InsertWorkItem",
+      "count": 1
+    },
+    {
+      "package": "Number",
+      "action": "increment",
+      "count": 1
+    },
+    {
+      "package": "HPI-Global-Datatable",
+      "action": "FilterDatatable",
+      "count": 1
+    },
+    {
+      "package": "Utils",
+      "action": "stringtodate",
+      "count": 1
+    },
+    {
+      "package": "String",
+      "action": "subString",
+      "count": 1
+    },
+    {
+      "package": "Excel_MS",
+      "action": "SaveAs",
+      "count": 1
+    },
+    {
+      "package": "Database",
+      "action": "store",
+      "count": 1
+    },
+    {
+      "package": "Framework",
+      "action": "deleteOlderFiles",
+      "count": 1
+    },
+    {
+      "package": "Framework",
+      "action": "getSystemDetails",
+      "count": 1
+    },
+    {
+      "package": "Framework",
+      "action": "getSystemPaths",
+      "count": 1
+    },
+    {
+      "package": "Framework",
+      "action": "excelFormulaEvaluator",
+      "count": 1
+    },
+    {
+      "package": "String",
+      "action": "length",
+      "count": 1
+    },
+    {
+      "package": "Framework",
+      "action": "initialize",
+      "count": 1
+    },
+    {
+      "package": "Framework",
+      "action": "getConfig",
+      "count": 1
+    },
+    {
+      "package": "Framework",
+      "action": "getEmails",
+      "count": 1
+    },
+    {
+      "package": "List",
+      "action": "clear",
+      "count": 1
+    },
+    {
+      "package": "HPI-Global-Excel",
+      "action": "ReadRange",
+      "count": 1
+    },
+    {
+      "package": "Datetime",
+      "action": "subtract",
+      "count": 1
+    },
+    {
+      "package": "Screen",
+      "action": "captureDesktop",
+      "count": 1
+    },
+    {
+      "package": "HPI-Global-O365Email",
+      "action": "ReadEmailWithFilters",
+      "count": 1
+    },
+    {
+      "package": "HPI-Global-O365Email",
+      "action": "GetMailObjectByID",
+      "count": 1
+    },
+    {
+      "package": "HPI-Global-O365Email",
+      "action": "MarkAsReadOrUnread",
+      "count": 1
+    },
+    {
+      "package": "Framework",
+      "action": "getUniqueId",
+      "count": 1
+    },
+    {
+      "package": "HPI-Global-O365Email",
+      "action": "DownloadAllAttachments",
+      "count": 1
+    },
+    {
+      "package": "Datetime",
+      "action": "differenceBetweenDates",
+      "count": 1
+    },
+    {
+      "package": "String",
+      "action": "beforeAfter",
+      "count": 1
+    },
+    {
+      "package": "Framework",
+      "action": "getFiles",
+      "count": 1
+    },
+    {
+      "package": "Folder",
+      "action": "copyFolder",
+      "count": 1
+    },
+    {
+      "package": "File",
+      "action": "createFile",
+      "count": 1
+    },
+    {
+      "package": "Window",
+      "action": "closeWindow",
+      "count": 1
+    }
+  ],
+  "errors": []
+}
